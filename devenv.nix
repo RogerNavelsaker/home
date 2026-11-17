@@ -11,9 +11,9 @@
     pkgs.gnupg
     pkgs.nix
     pkgs.sops
-    inputs.browser-cli.packages.${pkgs.system}.default
-    inputs.mulch.packages.${pkgs.system}.default
-    inputs.seeds.packages.${pkgs.system}.default
+    inputs.nixpkgs-meta.packageSets.${pkgs.system}.nixpkg-browser-cli.default
+    inputs.nixpkgs-meta.packageSets.${pkgs.system}.nixpkg-mulch.default
+    inputs.nixpkgs-meta.packageSets.${pkgs.system}.nixpkg-seeds.default
   ];
 
   enterShell = ''

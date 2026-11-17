@@ -1,13 +1,9 @@
 inputs:
   nixpkgs:
-    url: github:cachix/devenv-nixpkgs/rolling
-  browser-cli:
-    url: github:RogerNavelsaker/nixpkg-browser-cli
-  canopy:
-    url: github:RogerNavelsaker/nixpkg-canopy
-  mulch:
-    url: github:RogerNavelsaker/nixpkg-mulch
-  seeds:
-    url: github:RogerNavelsaker/nixpkg-seeds
-  trellis:
-    url: github:RogerNavelsaker/nixpkg-trellis
+    # nixpkgs-multiverse tip pinned to Nixpkgs commit d5cc6833999746cffdfe0598f7bc801a57b887a9
+    url: github:NixOS/nixpkgs/d5cc6833999746cffdfe0598f7bc801a57b887a9
+  nixpkgs-meta:
+    url: github:RogerNavelsaker/nixpkgs
+    inputs:
+      nixpkgs:
+        follows: nixpkgs
