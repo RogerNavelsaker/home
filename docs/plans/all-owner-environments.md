@@ -45,7 +45,7 @@ Use `/workspace/home` as the shared Devenv base for all active owner repositorie
 ## Open validation points
 - Absolute Home-module imports passed in linehash and all 37 package integrations; continue validating each non-package project configuration before broad application.
 - Automatic activation remains unverified: host `direnv` is not on PATH; determine shell-hook and approval requirements without modifying global shell configuration.
-- New repo `.envrc` files use `use devenv` and take precedence over the ancestor `/workspace/.envrc`; its observed directives include `source_env_if_exists "$HOME/.envrc"` and `use devenv`. Child modules import Home core, but host direnv is unavailable, so confirm whether this should replace workspace activation or preserve the user-level source behavior before extending this pattern.
+- Environment stacking is via each repo's `devenv.nix` importing `/workspace/home/devenv.base.nix`, then activating that repo with `use devenv`; do not source the ancestor `/workspace/.envrc` or `$HOME/.envrc`.
 - Classify repos that currently use non-Devenv `use flake` or custom `.envrc` flows before adapting them.
 
 ### For Executor
