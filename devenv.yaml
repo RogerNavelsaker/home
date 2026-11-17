@@ -1,0 +1,13 @@
+inputs:
+  nixpkgs:
+    url: github:cachix/devenv-nixpkgs/rolling
+  browser-cli:
+    url: github:RogerNavelsaker/nixpkg-browser-cli
+  canopy:
+    url: github:RogerNavelsaker/nixpkg-canopy
+  mulch:
+    url: github:RogerNavelsaker/nixpkg-mulch
+  seeds:
+    url: github:RogerNavelsaker/nixpkg-seeds
+  trellis:
+    url: github:RogerNavelsaker/nixpkg-trellis

@@ -1,3 +1,5 @@
 **/node_modules/
 .agents/skills/web-fetch/scripts/extract-cli.js
 .agents/skills/web-fetch/scripts/defuddle-page-to-markdown.js
+.devenv/
+.direnv/
