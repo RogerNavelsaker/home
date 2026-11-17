@@ -103,7 +103,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [nixpkg-nebula-lighthouse](https://github.com/RogerNavelsaker/nixpkg-nebula-lighthouse) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-nebula-lighthouse/main` — branch `main`.
 - [nixpkg-officeparser](https://github.com/RogerNavelsaker/nixpkg-officeparser) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-officeparser` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-officeparser/main` — branch `main`.
 - [nixpkg-openbao](https://github.com/RogerNavelsaker/nixpkg-openbao) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-openbao/main` — branch `main`.
 - [nixpkg-pdfcraft](https://github.com/RogerNavelsaker/nixpkg-pdfcraft) — public; default branch: `main`.
@@ -127,7 +127,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [nixpkg-repo-updater](https://github.com/RogerNavelsaker/nixpkg-repo-updater) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-repo-updater/main` — branch `main`.
 - [nixpkg-sapling](https://github.com/RogerNavelsaker/nixpkg-sapling) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-sapling` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-sapling/main` — branch `main`.
 - [nixpkg-searxng](https://github.com/RogerNavelsaker/nixpkg-searxng) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-searxng/main` — branch `main`.
 - [nixpkg-seeds](https://github.com/RogerNavelsaker/nixpkg-seeds) — public; default branch: `main`.
