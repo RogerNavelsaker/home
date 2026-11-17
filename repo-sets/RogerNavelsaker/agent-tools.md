@@ -16,7 +16,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [pi-cot](https://github.com/RogerNavelsaker/pi-cot) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/pi-cot` — branch `feat/cot-learn`.
 - [pi-lossless](https://github.com/RogerNavelsaker/pi-lossless) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/pi-lossless` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/pi-lossless/main` — branch `main`.
 - [pi-mnemosyne](https://github.com/RogerNavelsaker/pi-mnemosyne) — private; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/pi-mnemosyne` — branch `fix/auto-retain-non-string-prompt`.
 - [pi-nushell-guidance](https://github.com/RogerNavelsaker/pi-nushell-guidance) — private; default branch: `main`.
