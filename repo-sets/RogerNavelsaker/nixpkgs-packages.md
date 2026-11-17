@@ -3,69 +3,69 @@
 GitHub inventory and visibility checked 2026-11-17. Local checkout paths below are the paths observed in the owner-root scan; this is not a complete worktree registry. Do not move existing checkouts based on this snapshot.
 
 - [nixpkg-antigravity](https://github.com/RogerNavelsaker/nixpkg-antigravity) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-antigravity` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-antigravity/main` — branch `main`.
 - [nixpkg-authelia](https://github.com/RogerNavelsaker/nixpkg-authelia) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-authelia` — branch `main`.
 - [nixpkg-automated-plan-reviser-pro](https://github.com/RogerNavelsaker/nixpkg-automated-plan-reviser-pro) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-automated-plan-reviser-pro` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-automated-plan-reviser-pro/main` — branch `main`.
 - [nixpkg-aweb](https://github.com/RogerNavelsaker/nixpkg-aweb) — public; default branch: `main`.
   - Local status: no checkout found in the owner-root scan (remote-only in the inventory).
 - [nixpkg-beads-rust](https://github.com/RogerNavelsaker/nixpkg-beads-rust) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-beads-rust` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-beads-rust/main` — branch `main`.
 - [nixpkg-beads-viewer](https://github.com/RogerNavelsaker/nixpkg-beads-viewer) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-beads-viewer` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-beads-viewer/main` — branch `main`.
 - [nixpkg-beeper-desktop-cli](https://github.com/RogerNavelsaker/nixpkg-beeper-desktop-cli) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-beeper-desktop-cli` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-beeper-desktop-cli/main` — branch `main`.
 - [nixpkg-bifrost](https://github.com/RogerNavelsaker/nixpkg-bifrost) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-bifrost` — branch `main`.
 - [nixpkg-browser-cli](https://github.com/RogerNavelsaker/nixpkg-browser-cli) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-browser-cli` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-browser-cli/main` — branch `main`.
 - [nixpkg-burrow](https://github.com/RogerNavelsaker/nixpkg-burrow) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-burrow` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-burrow/main` — branch `main`.
 - [nixpkg-cadcraft](https://github.com/RogerNavelsaker/nixpkg-cadcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-cadcraft` — branch `main`.
 - [nixpkg-canopy](https://github.com/RogerNavelsaker/nixpkg-canopy) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-canopy` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-canopy/main` — branch `main`.
 - [nixpkg-cass-memory-system](https://github.com/RogerNavelsaker/nixpkg-cass-memory-system) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-cass-memory-system` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-cass-memory-system/main` — branch `main`.
 - [nixpkg-caveman](https://github.com/RogerNavelsaker/nixpkg-caveman) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-caveman` — branch `main`.
 - [nixpkg-claude-code](https://github.com/RogerNavelsaker/nixpkg-claude-code) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-claude-code` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-claude-code/main` — branch `main`.
 - [nixpkg-cloudflare-cli](https://github.com/RogerNavelsaker/nixpkg-cloudflare-cli) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-cloudflare-cli` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-cloudflare-cli/main` — branch `main`.
 - [nixpkg-codex](https://github.com/RogerNavelsaker/nixpkg-codex) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-codex` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-codex/main` — branch `main`.
 - [nixpkg-coding-agent-account-manager](https://github.com/RogerNavelsaker/nixpkg-coding-agent-account-manager) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-coding-agent-account-manager` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-coding-agent-account-manager/main` — branch `main`.
 - [nixpkg-coding-agent-session-search](https://github.com/RogerNavelsaker/nixpkg-coding-agent-session-search) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-coding-agent-session-search` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-coding-agent-session-search/main` — branch `main`.
 - [nixpkg-crawl4ai](https://github.com/RogerNavelsaker/nixpkg-crawl4ai) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-crawl4ai` — branch `main`.
 - [nixpkg-crawlberg](https://github.com/RogerNavelsaker/nixpkg-crawlberg) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-crawlberg` — branch `main`.
 - [nixpkg-cross-agent-session-resumer](https://github.com/RogerNavelsaker/nixpkg-cross-agent-session-resumer) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-cross-agent-session-resumer` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-cross-agent-session-resumer/main` — branch `main`.
 - [nixpkg-deckcraft](https://github.com/RogerNavelsaker/nixpkg-deckcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-deckcraft` — branch `main`.
 - [nixpkg-designcraft](https://github.com/RogerNavelsaker/nixpkg-designcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-designcraft` — branch `main`.
 - [nixpkg-destructive-command-guard](https://github.com/RogerNavelsaker/nixpkg-destructive-command-guard) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-destructive-command-guard` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-destructive-command-guard/main` — branch `main`.
 - [nixpkg-docling](https://github.com/RogerNavelsaker/nixpkg-docling) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-docling-serve` — branch `main`.
 - [nixpkg-effectcraft](https://github.com/RogerNavelsaker/nixpkg-effectcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-effectcraft` — branch `main`.
 - [nixpkg-engram](https://github.com/RogerNavelsaker/nixpkg-engram) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-engram` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-engram/main` — branch `main`.
 - [nixpkg-figcraft](https://github.com/RogerNavelsaker/nixpkg-figcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-figcraft` — branch `main`.
 - [nixpkg-filmcraft](https://github.com/RogerNavelsaker/nixpkg-filmcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-filmcraft` — branch `main`.
 - [nixpkg-flyscrape](https://github.com/RogerNavelsaker/nixpkg-flyscrape) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-flyscrape` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-flyscrape/main` — branch `main`.
 - [nixpkg-gemini](https://github.com/RogerNavelsaker/nixpkg-gemini) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-gemini` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-gemini/main` — branch `main`.
 - [nixpkg-gridcraft](https://github.com/RogerNavelsaker/nixpkg-gridcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-gridcraft` — branch `main`.
 - [nixpkg-headroom](https://github.com/RogerNavelsaker/nixpkg-headroom) — public; default branch: `main`.
@@ -75,27 +75,27 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [nixpkg-infisical](https://github.com/RogerNavelsaker/nixpkg-infisical) — private; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-infisical` — branch `main`.
 - [nixpkg-knip](https://github.com/RogerNavelsaker/nixpkg-knip) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-knip` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-knip/main` — branch `main`.
 - [nixpkg-lean-ctl](https://github.com/RogerNavelsaker/nixpkg-lean-ctl) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-lean-ctl` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-lean-ctl/main` — branch `main`.
 - [nixpkg-lean-ctx](https://github.com/RogerNavelsaker/nixpkg-lean-ctx) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-lean-ctx` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-lean-ctx/main` — branch `main`.
 - [nixpkg-lightcraft](https://github.com/RogerNavelsaker/nixpkg-lightcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-lightcraft` — branch `main`.
 - [nixpkg-linehash](https://github.com/RogerNavelsaker/nixpkg-linehash) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-linehash` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-linehash/main` — branch `main`.
 - [nixpkg-litellm](https://github.com/RogerNavelsaker/nixpkg-litellm) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-litellm` — branch `main`.
 - [nixpkg-mcp-agent-mail-rust](https://github.com/RogerNavelsaker/nixpkg-mcp-agent-mail-rust) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-mcp-agent-mail-rust` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-mcp-agent-mail-rust/main` — branch `main`.
 - [nixpkg-meta-skill](https://github.com/RogerNavelsaker/nixpkg-meta-skill) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-meta-skill` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-meta-skill/main` — branch `main`.
 - [nixpkg-mnemosyne](https://github.com/RogerNavelsaker/nixpkg-mnemosyne) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-mnemosyne` — branch `main`.
 - [nixpkg-mulch](https://github.com/RogerNavelsaker/nixpkg-mulch) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-mulch` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-mulch/main` — branch `main`.
 - [nixpkg-named-tmux-manager](https://github.com/RogerNavelsaker/nixpkg-named-tmux-manager) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-named-tmux-manager` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-named-tmux-manager/main` — branch `main`.
 - [nixpkg-nebula-commander](https://github.com/RogerNavelsaker/nixpkg-nebula-commander) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-nebula-commander` — branch `main`.
 - [nixpkg-nebula-gateway](https://github.com/RogerNavelsaker/nixpkg-nebula-gateway) — public; default branch: `main`.
@@ -113,43 +113,43 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [nixpkg-pi-bolt](https://github.com/RogerNavelsaker/nixpkg-pi-bolt) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-pi-bolt` — branch `main`.
 - [nixpkg-pi-coding-agent](https://github.com/RogerNavelsaker/nixpkg-pi-coding-agent) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-pi-coding-agent` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-pi-coding-agent/main` — branch `main`.
 - [nixpkg-pi-coding-agent-rust](https://github.com/RogerNavelsaker/nixpkg-pi-coding-agent-rust) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-pi-coding-agent-rust` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-pi-coding-agent-rust/main` — branch `main`.
 - [nixpkg-pi-compression-proxy](https://github.com/RogerNavelsaker/nixpkg-pi-compression-proxy) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-pi-compression-proxy` — branch `main`.
 - [nixpkg-plot](https://github.com/RogerNavelsaker/nixpkg-plot) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-plot` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-plot/main` — branch `main`.
 - [nixpkg-postgresql](https://github.com/RogerNavelsaker/nixpkg-postgresql) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-postgresql` — branch `main`.
 - [nixpkg-process-triage](https://github.com/RogerNavelsaker/nixpkg-process-triage) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-process-triage` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-process-triage/main` — branch `main`.
 - [nixpkg-repo-updater](https://github.com/RogerNavelsaker/nixpkg-repo-updater) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-repo-updater` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-repo-updater/main` — branch `main`.
 - [nixpkg-sapling](https://github.com/RogerNavelsaker/nixpkg-sapling) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-sapling` — branch `main`.
 - [nixpkg-searxng](https://github.com/RogerNavelsaker/nixpkg-searxng) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-searxng` — branch `main`.
 - [nixpkg-seeds](https://github.com/RogerNavelsaker/nixpkg-seeds) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-seeds` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-seeds/main` — branch `main`.
 - [nixpkg-simultaneous-launch-button](https://github.com/RogerNavelsaker/nixpkg-simultaneous-launch-button) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-simultaneous-launch-button` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-simultaneous-launch-button/main` — branch `main`.
 - [nixpkg-smallstep-ca](https://github.com/RogerNavelsaker/nixpkg-smallstep-ca) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-smallstep-ca` — branch `main`.
 - [nixpkg-soundcraft](https://github.com/RogerNavelsaker/nixpkg-soundcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-soundcraft` — branch `main`.
 - [nixpkg-terrarium](https://github.com/RogerNavelsaker/nixpkg-terrarium) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-terrarium` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-terrarium/main` — branch `main`.
 - [nixpkg-tinacms-cli](https://github.com/RogerNavelsaker/nixpkg-tinacms-cli) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-tinacms-cli` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-tinacms-cli/main` — branch `main`.
 - [nixpkg-toolflow-mcp](https://github.com/RogerNavelsaker/nixpkg-toolflow-mcp) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-toolflow-mcp` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-toolflow-mcp/main` — branch `main`.
 - [nixpkg-toon-rust](https://github.com/RogerNavelsaker/nixpkg-toon-rust) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-toon-rust` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-toon-rust/main` — branch `main`.
 - [nixpkg-trellis](https://github.com/RogerNavelsaker/nixpkg-trellis) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-trellis` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-trellis/main` — branch `main`.
 - [nixpkg-ultimate-bug-scanner](https://github.com/RogerNavelsaker/nixpkg-ultimate-bug-scanner) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-ultimate-bug-scanner` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-ultimate-bug-scanner/main` — branch `main`.
 - [nixpkg-valkey](https://github.com/RogerNavelsaker/nixpkg-valkey) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-valkey` — branch `main`.
 - [nixpkg-vaultwarden](https://github.com/RogerNavelsaker/nixpkg-vaultwarden) — public; default branch: `main`.

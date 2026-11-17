@@ -2,6 +2,9 @@
 
 Local-only progress record for the all-owner rollout. No changes were pushed.
 
+
+**Checkout path migration:** All 40 `nixpkg-*` primary-only checkouts now live at `<repo>/main`. HEADs, `main` branch, clean status, single-worktree registrations, and ignored-path listings matched before and after each move; all 40 passed the Devenv smoke gate after relocation. No multi-worktree primary has been moved.
+
 Completed integrations: 41 repositories. The 40 `nixpkg-*` repos are on `main` under the workspace main-only packaging policy; `linehash` is on `chore/home-env-stack`. All package commits are locally one commit ahead of origin and their worktrees are clean. The Home core module currently lives at `/workspace/home/devenv.base.nix`.
 
 Package verification gate: `devenv shell -- bash -c 'git --version; direnv --version; printenv REPOS_ROOT'` — passed for all 40 package repos (Git 2.56.0, direnv 2.38.2, `REPOS_ROOT=/workspace`).
