@@ -16,7 +16,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [tailnet-gateway](https://github.com/RogerNavelsaker/tailnet-gateway) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/tailnet-gateway` — branch `main`.
 - [terrarium](https://github.com/RogerNavelsaker/terrarium) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/terrarium` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/terrarium/main` — branch `main`.
 - [unsloth-zoo](https://github.com/RogerNavelsaker/unsloth-zoo) — public; default branch: `main`.
   - Local status: no checkout found in the owner-root scan (remote-only in the inventory).
 - [workout-sync](https://github.com/RogerNavelsaker/workout-sync) — private; default branch: `main`.
