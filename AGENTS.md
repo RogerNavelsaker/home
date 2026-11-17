@@ -13,10 +13,11 @@ Keep repository-specific implementation guidance in the owning repository. Use t
 For new checkouts and branch worktrees, use:
 
 `/workspace/<owner>/<repo>/<branch>/`
+From `<repo>/<default-branch>`, Worktrunk should use `worktree-path = "{{ repo_path }}/../{{ branch }}"` so branch directories are siblings. Apply a global override only after checkout paths are normalized; otherwise this template can point outside the repo container.
 
-Keep branch names unchanged; a slash in a branch name becomes a nested directory. This path convention does not authorize moving existing checkouts.
+Keep branch names unchanged; a slash in a branch name becomes a nested directory. The user has approved normalizing existing checkouts to this layout; follow the repo-by-repo migration plan and safety checks.
 
-Before any future move, inspect Git status, staged and untracked changes, worktree registrations, and repository tooling. Preserve existing work and do not prune stale worktree records without separate authorization. Follow each repository’s own branch policy.
+Before moving existing checkouts, follow `docs/plans/all-owner-environments.md` and inspect Git status, staged/untracked/ignored data, worktree registrations, and repository tooling. Preserve existing work; do not prune stale worktree records. Follow each repository’s own branch policy.
 If a refactor needs a clean `main` or `master` checkout while the current checkout is dirty, preserve that work in a separate branch-specific checkout and create the clean default-branch checkout alongside it. Verify the branch, status, and worktree registrations first; never overwrite or discard the dirty checkout.
 
 ## Shared environment
