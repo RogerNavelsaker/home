@@ -26,7 +26,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [pi-toolflow](https://github.com/RogerNavelsaker/pi-toolflow) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/pi-toolflow` — branch `main`.
 - [pi-volition](https://github.com/RogerNavelsaker/pi-volition) — private; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/pi-volition` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/pi-volition/main` — branch `main`.
 - [pi-wigolo](https://github.com/RogerNavelsaker/pi-wigolo) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/pi-wigolo/main` — branch `main`.
 - [pull-requests](https://github.com/RogerNavelsaker/pull-requests) — public; default branch: `main`.
