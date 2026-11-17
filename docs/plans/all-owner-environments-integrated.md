@@ -3,12 +3,30 @@
 Local-only progress record for the all-owner rollout. No changes were pushed.
 
 
-**Checkout path migration:** All 41 `nixpkg-*` primary-only checkouts now live at `<repo>/main`; HEADs, clean status, ignored paths, registrations, and post-move Devenv gates matched. `linehash` now has its primary at `linehash/main` and integration worktree at `linehash/chore/home-env-stack`; both checkouts' HEADs, status, ignored paths, and registrations matched, and its Devenv smoke plus 30 Rust tests passed. The integration branch `.envrc` uses only `use devenv`; untouched `linehash/main/.envrc` still has legacy `source_up` and is outside that branch.
+**Checkout path migration:** All 59 `nixpkg-*` primary-only checkouts now live at `<repo>/main`; 18 additional clean primary-only package checkouts were moved and verified in this batch. HEADs, clean status, ignored paths, registrations, and post-move Devenv gates matched. `linehash` now has its primary at `linehash/main` and integration worktree at `linehash/chore/home-env-stack`; both checkouts' HEADs, status, ignored paths, and registrations matched, and its Devenv smoke plus 30 Rust tests passed. The integration branch `.envrc` uses only `use devenv`; untouched `linehash/main/.envrc` still has legacy `source_up` and is outside that branch.
 **OpenAI OAuth:** The primary, two existing active linked branches, and clean `main` now live under `openai-oauth/<branch>`; the user-owned untracked plan and original ignored-path sets were preserved. Local `main` was a strict ancestor of freshly fetched `origin/main` and fast-forwarded 43 commits; clean `main` was created at `bfadded`. Five missing/prunable registrations remain unchanged. A clean `chore/home-env-stack` task worktree was then added and committed locally as `1d9e21b`, importing `/workspace/home/devenv.base.nix`; Devenv smoke, `bun install --frozen-lockfile`, and `bun run typecheck` (14/14 tasks) passed. The user Worktrunk config's `{{ repo_path }}/../../{{ branch }}` project override was verified; no pushes.
 
-Completed integrations: 43 repositories. The 41 `nixpkg-*` repos are on `main` under the workspace main-only packaging policy; `linehash` and `openai-oauth` use task worktrees. Linehash's integration branch is clean at `/workspace/RogerNavelsaker/linehash/chore/home-env-stack`; OpenAI OAuth's is clean at `/workspace/RogerNavelsaker/openai-oauth/chore/home-env-stack`. All package commits are locally one commit ahead of origin and their worktrees are clean. The Home core module currently lives at `/workspace/home/devenv.base.nix`.
+| `RogerNavelsaker/nixpkg-herdr` | `main` | `4b8ab90` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-mnemosyne` | `main` | `7c21f7b` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-xberg` | `main` | `29a46ce` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-valkey` | `main` | `9014c66` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-vaultwarden` | `main` | `a201f1d` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-postgresql` | `main` | `6460c20` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-searxng` | `main` | `1fe7313` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-litellm` | `main` | `f4f6ae7` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-crawlberg` | `main` | `6695520` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-crawl4ai` | `main` | `fcc056d` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-infisical` | `main` | `d18a1c3` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-authelia` | `main` | `c0a5bb4` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-smallstep-ca` | `main` | `e1413cc` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-openbao` | `main` | `de10494` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-nebula-lighthouse` | `main` | `4e6a288` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-nebula-commander` | `main` | `5ce16ec` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-nebula-gateway` | `main` | `053248d` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+| `RogerNavelsaker/nixpkg-pi-bolt` | `main` | `6a8beca` | Devenv smoke passed (Git 2.56.0, direnv 2.38.2, Bun 1.4.4, `REPOS_ROOT=/workspace`) |
+Completed integrations: 61 repositories. The 59 `nixpkg-*` repos are on `main` under the workspace main-only packaging policy; `linehash` and `openai-oauth` use task worktrees. Linehash's integration branch is clean at `/workspace/RogerNavelsaker/linehash/chore/home-env-stack`; OpenAI OAuth's is clean at `/workspace/RogerNavelsaker/openai-oauth/chore/home-env-stack`. All package commits are locally one commit ahead of origin and their worktrees are clean. The Home core module currently lives at `/workspace/home/devenv.base.nix`.
 
-Package verification gate: `devenv shell -- bash -c 'git --version; direnv --version; printenv REPOS_ROOT'` — passed for all 41 package repos (Git 2.56.0, direnv 2.38.2, `REPOS_ROOT=/workspace`).
+Package verification gate: `devenv shell -- bash -c 'git --version; direnv --version; printenv REPOS_ROOT'` — passed for all 59 package repos (Git 2.56.0, direnv 2.38.2, `REPOS_ROOT=/workspace`). The latest 18 also passed `bun --version` (1.4.4).
 Linehash verification: `devenv shell -- bash -c 'git --version; direnv --version; printenv REPOS_ROOT'` and `cargo test` — passed (30 tests across the two bin targets).
 
 | Repository | Branch | Commit | Verification |
