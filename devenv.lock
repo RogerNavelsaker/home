@@ -920,6 +920,21 @@
         "type": "github"
       }
     },
+    "multiverse": {
+      "locked": {
+        "lastModified": 1794870885,
+        "narHash": "sha256-0g9Pil2rgPf6QQB/OcibCeOsHu9Xn4wLGI7kSlKVvzY=",
+        "owner": "fzakaria",
+        "repo": "nixpkgs-multiverse",
+        "rev": "42209105bb0ed8787cd4c71e4b57a5751578f9c9",
+        "type": "github"
+      },
+      "original": {
+        "owner": "fzakaria",
+        "repo": "nixpkgs-multiverse",
+        "type": "github"
+      }
+    },
     "nixpkg-antigravity": {
       "inputs": {
         "flake-utils": "flake-utils",
@@ -2955,6 +2970,7 @@
     "root": {
       "inputs": {
         "devenv": "devenv",
+        "multiverse": "multiverse",
         "nixpkgs": "nixpkgs",
         "nixpkgs-meta": "nixpkgs-meta"
       }
