@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Enriched Artifact</title>
+<script src="https://cdn.jsdelivr.net/npm/@unocss/runtime"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
+</head>
+<body class="m-0 bg-neutral-950 text-neutral-100 font-sans">
+<main class="mx-auto max-w-6xl p-6" x-data="artifactApp()">
+  <header class="mb-5 flex flex-wrap items-end justify-between gap-3 border-b border-neutral-800 pb-4">
+    <div>
+      <p class="m-0 text-xs uppercase tracking-wide text-sky-300">Review artifact</p>
+      <h1 class="m-0 text-2xl font-semibold" x-text="data.title"></h1>
+    </div>
+    <button class="rounded-md border border-sky-500 px-3 py-2 text-sm text-sky-200" @click="copyExport()">
+      Copy export
+    </button>
+  </header>
+
+  <nav class="mb-4 flex gap-2">
+    <template x-for="tab in tabs" :key="tab.id">
+      <button
+        class="rounded-md border px-3 py-2 text-sm"
+        :class="activeTab === tab.id ? 'border-sky-500 text-sky-200' : 'border-neutral-800 text-neutral-300'"
+        @click="activeTab = tab.id"
+        x-text="tab.label"></button>
+    </template>
+  </nav>
+
+  <section x-show="activeTab === 'overview'" class="grid gap-3 md:grid-cols-3">
+    <template x-for="card in data.cards" :key="card.title">
+      <article class="rounded-lg border border-neutral-800 bg-neutral-900 p-4">
+        <h2 class="m-0 text-sm font-semibold" x-text="card.title"></h2>
+        <p class="mb-0 text-sm text-neutral-400" x-text="card.body"></p>
+      </article>
+    </template>
+  </section>
+
+  <section x-show="activeTab === 'review'" class="space-y-3">
+    <template x-for="item in data.questions" :key="item">
+      <label class="block rounded-lg border border-neutral-800 bg-neutral-900 p-4">
+        <span class="block text-sm font-semibold" x-text="item"></span>
+        <textarea class="mt-2 min-h-24 w-full rounded-md border border-neutral-700 bg-neutral-950 p-2 text-sm text-neutral-100"></textarea>
+      </label>
+    </template>
+  </section>
+
+  <section x-show="activeTab === 'export'">
+    <pre id="export-preview" class="whitespace-pre-wrap rounded-lg border border-neutral-800 bg-black p-4 text-sm">Click copy to generate.</pre>
+  </section>
+</main>
+<script>
+function artifactApp() {
+  return {
+    activeTab: "overview",
+    tabs: [
+      { id: "overview", label: "Overview" },
+      { id: "review", label: "Review" },
+      { id: "export", label: "Export" }
+    ],
+    data: {
+      title: "Enriched Artifact",
+      cards: [
+        { title: "Decision", body: "State the decision in one sentence." },
+        { title: "Boundary", body: "State the limit clearly." },
+        { title: "Verification", body: "State the evidence needed before acceptance." }
+      ],
+      questions: ["Is the scope clear?", "Are the guardrails enough?"]
+    },
+    buildExport() {
+      return [
+        "# " + this.data.title,
+        "",
+        "## Overview",
+        ...this.data.cards.map(card => `- ${card.title}: ${card.body}`),
+        "",
+        "## Questions",
+        ...this.data.questions.map((question, index) => `${index + 1}. ${question}`)
+      ].join("\n");
+    },
+    async copyExport() {
+      const text = this.buildExport();
+      document.getElementById("export-preview").textContent = text;
+      await navigator.clipboard.writeText(text);
+      this.activeTab = "export";
+    }
+  };
+}
+</script>
+</body>
+</html>

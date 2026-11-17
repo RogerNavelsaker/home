@@ -1,0 +1,30 @@
+# Home Repo Agent Guide
+
+This repository is the shared agent starting point at `/workspace/home`. It holds Home Repo guidance, reusable skills, and repository-set pointers. Do not add a `CLAUDE.md`.
+
+## Guidance scope
+
+This file adds Home Repo guidance. The user-level `~/.pi/agent/AGENTS.md` and workspace-level `/workspace/AGENTS.md` remain applicable; do not duplicate their general instructions here.
+
+Keep repository-specific implementation guidance in the owning repository. Use the `repo-sets/` files to find repositories; they are pointers, not copies, submodules, or instructions to clone repositories.
+
+## Checkout layout
+
+For new checkouts and branch worktrees, use:
+
+`/workspace/<owner>/<repo>/<branch>/`
+
+Keep branch names unchanged; a slash in a branch name becomes a nested directory. This path convention does not authorize moving existing checkouts.
+
+Before any future move, inspect Git status, staged and untracked changes, worktree registrations, and repository tooling. Preserve existing work and do not prune stale worktree records without separate authorization. Follow each repository’s own branch policy.
+If a refactor needs a clean `main` or `master` checkout while the current checkout is dirty, preserve that work in a separate branch-specific checkout and create the clean default-branch checkout alongside it. Verify the branch, status, and worktree registrations first; never overwrite or discard the dirty checkout.
+
+## Shared skills
+
+Home Repo skills live under `.agents/skills/`. Keep supporting files with their skill and use paths relative to the skill directory.
+
+## Working safely
+
+Before editing another repository, read its nearest `AGENTS.md` and inspect its Git status, including staged and untracked changes. Preserve pre-existing work and use that repository’s environment and verification gate.
+
+Commit only task-owned changes after verification. Do not push or create a remote unless explicitly requested. Keep secrets and local-only state out of the Home Repo.

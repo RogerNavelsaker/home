@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Driven Artifact</title>
+<style>
+body { margin:0; font:14px/1.5 system-ui,sans-serif; background:#0d1117; color:#f0f6fc; }
+main { max-width:1120px; margin:0 auto; padding:24px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+.card { border:1px solid #30363d; background:#161b22; border-radius:8px; padding:14px; }
+pre { white-space:pre-wrap; border:1px solid #30363d; background:#010409; border-radius:8px; padding:14px; }
+button { border:1px solid #30363d; background:#161b22; color:#f0f6fc; border-radius:6px; padding:8px 10px; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title"></h1>
+  <div class="grid" id="cards"></div>
+  <h2>Export</h2>
+  <button onclick="copyExport()">Copy export</button>
+  <pre id="export-preview">Generated from data on copy.</pre>
+</main>
+<script>
+const data = {
+  title: "Data Driven Artifact",
+  cards: [
+    ["Role", "Describe the role."],
+    ["Input", "Describe the input."],
+    ["Output", "Describe the output."]
+  ]
+};
+
+function render() {
+  document.getElementById("title").textContent = data.title;
+  document.getElementById("cards").innerHTML = data.cards
+    .map(([title, body]) => `<article class="card"><h3>${title}</h3><p>${body}</p></article>`)
+    .join("");
+}
+
+function buildExport() {
+  return [`# ${data.title}`, "", ...data.cards.map(([title, body]) => `- ${title}: ${body}`)].join("\n");
+}
+
+function copyExport() {
+  const text = buildExport();
+  document.getElementById("export-preview").textContent = text;
+  navigator.clipboard.writeText(text);
+}
+
+render();
+</script>
+</body>
+</html>

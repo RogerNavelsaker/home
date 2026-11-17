@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review Artifact</title>
+<style>
+:root { --bg:#0d1117; --panel:#161b22; --text:#f0f6fc; --muted:#8b949e; --border:#30363d; --accent:#58a6ff; }
+body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 system-ui,sans-serif; }
+nav { position:sticky; top:0; display:flex; gap:8px; padding:12px; background:rgba(13,17,23,.95); border-bottom:1px solid var(--border); }
+button { border:1px solid var(--border); background:var(--panel); color:var(--text); border-radius:6px; padding:8px 10px; cursor:pointer; }
+button.active { border-color:var(--accent); color:var(--accent); }
+main { max-width:1120px; margin:0 auto; padding:24px; }
+.tab { display:none; } .tab.active { display:block; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+.card,.panel { border:1px solid var(--border); background:var(--panel); border-radius:8px; padding:14px; }
+.muted { color:var(--muted); }
+pre { white-space:pre-wrap; border:1px solid var(--border); background:#010409; border-radius:8px; padding:14px; }
+</style>
+</head>
+<body>
+<nav>
+  <button class="active" onclick="showTab(event,'overview')">Overview</button>
+  <button onclick="showTab(event,'review')">Review</button>
+  <button onclick="showTab(event,'export')">Export</button>
+</nav>
+<main>
+  <section id="tab-overview" class="tab active">
+    <h1>Review Artifact</h1>
+    <div class="grid" id="overview-cards"></div>
+  </section>
+  <section id="tab-review" class="tab">
+    <h1>Review</h1>
+    <div id="questions"></div>
+  </section>
+  <section id="tab-export" class="tab">
+    <h1>Export</h1>
+    <button onclick="copyPrompt(event)">Copy prompt</button>
+    <pre id="generated-prompt">Click copy to generate from HTML/data.</pre>
+  </section>
+</main>
+<script>
+const artifact = {
+  cards: [
+    { title: "Decision", body: "State the decision in one sentence." },
+    { title: "Boundary", body: "State what is out of scope without naming distractions." }
+  ],
+  questions: ["Is the scope clear?", "Are the guardrails enough?"]
+};
+
+function showTab(event, name) {
+  document.querySelectorAll(".tab").forEach(tab => tab.classList.remove("active"));
+  document.querySelectorAll("nav button").forEach(btn => btn.classList.remove("active"));
+  document.getElementById("tab-" + name).classList.add("active");
+  event.currentTarget.classList.add("active");
+}
+
+function render() {
+  document.getElementById("overview-cards").innerHTML = artifact.cards.map(card =>
+    `<article class="card"><h3>${card.title}</h3><p>${card.body}</p></article>`
+  ).join("");
+  document.getElementById("questions").innerHTML = artifact.questions.map((q, i) =>
+    `<div class="panel"><strong>Q${i + 1}. ${q}</strong><textarea style="width:100%;margin-top:8px"></textarea></div>`
+  ).join("");
+}
+
+function buildPrompt() {
+  return [
+    "# " + document.querySelector("h1").textContent.trim(),
+    "",
+    "## Overview",
+    ...artifact.cards.map(card => `- ${card.title}: ${card.body}`),
+    "",
+    "## Questions",
+    ...artifact.questions.map((q, i) => `${i + 1}. ${q}`)
+  ].join("\n");
+}
+
+function copyPrompt(event) {
+  const prompt = buildPrompt();
+  document.getElementById("generated-prompt").textContent = prompt;
+  navigator.clipboard.writeText(prompt);
+}
+
+render();
+</script>
+</body>
+</html>

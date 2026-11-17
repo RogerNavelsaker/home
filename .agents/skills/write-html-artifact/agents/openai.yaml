@@ -1,0 +1,3 @@
+display_name: Write HTML Artifact
+short_description: Build standalone HTML artifacts with reusable blocks and generated exports.
+default_prompt: Create a standalone HTML artifact. Keep HTML/data as the source of truth and generate copy/export text from the DOM or data rather than embedding duplicated Markdown.
