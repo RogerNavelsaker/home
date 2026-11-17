@@ -43,6 +43,7 @@ Make the Home Devenv base select its shared packages through a local `mv` alias 
 
 - Home declares remote `multiverse` (locked at `42209105bb0ed8787cd4c71e4b57a5751578f9c9`), keeps conventional `nixpkgs` at `d5cc6833999746cffdfe0598f7bc801a57b887a9`, uses `mv` for Nixpkgs packages and `rn` for meta-flake package outputs, and reserves `ns` in a comment. The exact `mv.at` revision, `devenv eval packages`, and the `git --version` / `direnv --version` / `REPOS_ROOT` smoke all passed.
 - `RogerNavelsaker/nixpkg-caveman/main` was directly preflighted. The multiverse input and lock were added in task commit `321b011`; package evaluation and shell smoke passed. Existing ignored `.devenv/` and the earlier user commit `4717da5` were preserved; nothing was pushed.
+- `RogerNavelsaker/linehash/chore/home-env-stack` was directly preflighted from live `main` (`e4c067e`). The multiverse input and lock were added in commit `9569da4`; `devenv eval packages` and shell smoke (Git, direnv, `REPOS_ROOT`, Cargo, rustc) passed. Existing ignored `.devenv/` and `target/` were preserved; code tests were not rerun because no source changed, and no push was made.
 - `nixpkg-antigravity/main` was not changed: its local `origin/main` (`b324df9`) differs from live GitHub `main` (`937b56c`). The checkout was clean apart from ignored `.devenv/`; treat it as unverified until the local ref is safely reconciled and directly re-audited.
 
 ## Rollback
