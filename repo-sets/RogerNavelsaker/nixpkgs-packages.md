@@ -53,7 +53,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [nixpkg-destructive-command-guard](https://github.com/RogerNavelsaker/nixpkg-destructive-command-guard) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-destructive-command-guard/main` — branch `main`.
 - [nixpkg-docling](https://github.com/RogerNavelsaker/nixpkg-docling) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-docling-serve` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-docling/main` — branch `main`.
 - [nixpkg-effectcraft](https://github.com/RogerNavelsaker/nixpkg-effectcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-effectcraft` — branch `main`.
 - [nixpkg-engram](https://github.com/RogerNavelsaker/nixpkg-engram) — public; default branch: `main`.
