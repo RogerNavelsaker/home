@@ -2,18 +2,13 @@
 
 {
   packages = with pkgs; [
-    age
-    browsh
     bun
     direnv
-    firefox
+    git
     github-cli
-    gnupg
     jq
-    nix
     nushell
     ripgrep
-    sops
     worktrunk
   ];
 

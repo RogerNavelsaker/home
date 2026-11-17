@@ -19,6 +19,12 @@ Keep branch names unchanged; a slash in a branch name becomes a nested directory
 Before any future move, inspect Git status, staged and untracked changes, worktree registrations, and repository tooling. Preserve existing work and do not prune stale worktree records without separate authorization. Follow each repository’s own branch policy.
 If a refactor needs a clean `main` or `master` checkout while the current checkout is dirty, preserve that work in a separate branch-specific checkout and create the clean default-branch checkout alongside it. Verify the branch, status, and worktree registrations first; never overwrite or discard the dirty checkout.
 
+## Shared environment
+
+`devenv.base.nix` is the common core-tool module for Home and compatible repo environments. Home-only packages remain in the Home project's own `devenv.nix` and are not inherited by repo modules. Enter Home with `devenv shell`; repo Devenv modules can import `/workspace/home/devenv.base.nix` while retaining repo-specific options. Do not assume two independent Devenv activations compose automatically.
+
+Home's `.envrc` uses `use devenv`. Automatic direnv activation also requires a host `direnv` binary and shell hook, plus approval of each `.envrc`; if those are unavailable, start with `devenv shell`. Preserve existing repo `.envrc` logic and never expose secret values. Keep `/workspace` source environment files untouched and keep committed flake inputs remote and locked.
+
 ## Shared skills
 
 Home Repo skills live under `.agents/skills/`. Keep supporting files with their skill and use paths relative to the skill directory.
