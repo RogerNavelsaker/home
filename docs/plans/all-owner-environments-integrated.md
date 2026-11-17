@@ -2,9 +2,9 @@
 
 Local-only progress record for the all-owner rollout. No changes were pushed.
 
-Completed integrations: 38 repositories. The 37 `nixpkg-*` repos are on `main` under the workspace main-only packaging policy; `linehash` is on `chore/home-env-stack`. All package commits are locally one commit ahead of origin and their worktrees are clean. The Home core module currently lives at `/workspace/home/devenv.base.nix`.
+Completed integrations: 41 repositories. The 40 `nixpkg-*` repos are on `main` under the workspace main-only packaging policy; `linehash` is on `chore/home-env-stack`. All package commits are locally one commit ahead of origin and their worktrees are clean. The Home core module currently lives at `/workspace/home/devenv.base.nix`.
 
-Package verification gate: `devenv shell -- bash -c 'git --version; direnv --version; printenv REPOS_ROOT'` — passed for all 37 package repos (Git 2.56.0, direnv 2.38.2, `REPOS_ROOT=/workspace`).
+Package verification gate: `devenv shell -- bash -c 'git --version; direnv --version; printenv REPOS_ROOT'` — passed for all 40 package repos (Git 2.56.0, direnv 2.38.2, `REPOS_ROOT=/workspace`).
 Linehash verification: `devenv shell -- bash -c 'git --version; printenv REPOS_ROOT'` and `cargo test` — passed (30 tests across the two bin targets).
 
 | Repository | Branch | Commit | Verification |
@@ -28,8 +28,11 @@ Linehash verification: `devenv shell -- bash -c 'git --version; printenv REPOS_R
 | `RogerNavelsaker/nixpkg-destructive-command-guard` | `main` | `72d0e86` | Devenv smoke passed |
 | `RogerNavelsaker/nixpkg-engram` | `main` | `0f72c3b` | Devenv smoke passed |
 | `RogerNavelsaker/nixpkg-flyscrape` | `main` | `a3efc37` | Devenv smoke passed |
+| `RogerNavelsaker/nixpkg-gemini` | `main` | `d60d0e2` | Devenv smoke passed |
 | `RogerNavelsaker/nixpkg-knip` | `main` | `39c8ef1` | Devenv smoke passed |
 | `RogerNavelsaker/nixpkg-lean-ctl` | `main` | `e803ed2` | Devenv smoke passed |
+| `RogerNavelsaker/nixpkg-lean-ctx` | `main` | `23a96e4` | Devenv smoke passed |
+| `RogerNavelsaker/nixpkg-linehash` | `main` | `818cb87` | Devenv smoke passed |
 | `RogerNavelsaker/nixpkg-mcp-agent-mail-rust` | `main` | `aa31e3f` | Devenv smoke passed |
 | `RogerNavelsaker/nixpkg-meta-skill` | `main` | `093c9ab` | Devenv smoke passed |
 | `RogerNavelsaker/nixpkg-mulch` | `main` | `8a74a0b` | Devenv smoke passed |
