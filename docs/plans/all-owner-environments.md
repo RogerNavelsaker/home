@@ -1,14 +1,23 @@
 # All-owner Devenv and direnv rollout
 
 ## Goal
-Use `/workspace/home/devenv.base.nix` as the shared Devenv base for all 143 active rollout targets (excluding GitHub-archived repositories and the user-designated archived workspace checkout), and normalize checkout paths to `/workspace/<owner>/<repo>/<default-branch>/` plus sibling `/workspace/<owner>/<repo>/<branch>/` checkouts. Keep repo-specific environments composable and preserve all existing work; configure Worktrunk to create branch folders inside each repo container.
+Use `/workspace/home/devenv.base.nix` as the shared Devenv core for all 143 active rollout targets; preserve repository-specific environment and guidance policies, and normalize compatible checkout paths to `/workspace/<owner>/<repo>/<default-branch>/` plus sibling `/workspace/<owner>/<repo>/<branch>/` worktrees. Keep repository environments independent of ancestor activation and standardize agent audits before delegating writes.
 
 ## Non-goals
 - Do not push, create remotes, rewrite remote history, or delete existing worktrees.
 - Do not modify the archived local checkout or metadata for `RogerNavelsaker/Repositories` or the three external-origin repositories found under owner roots.
 - Do not read or copy `.envrc` secret values; preserve existing `.envrc` logic.
+- Do not harmonize language-specific code style, linting, tests, or CI; preserve each repository's existing engineering conventions and verification gates.
 - Do not move any checkout until its complete Git/worktree state is audited and the migration method is proven; never discard data, prune missing registrations, or remove the old copy before verification.
 
+- Do not create hidden `.git.*` or `.wt-*` worktree paths. If repository policy conflicts with the canonical sibling-branch layout, stop and surface it for user resolution; do not use an alternate path without explicit approval.
+- Do not prune/remove worktrees or delete local/remote refs during alignment; do not use `fetch --prune`. A missing remote ref alone is not a cleanup reason.
+
+## Standardized agent protocol
+
+- Give audit agents disjoint repository lists and read-only authority. Require a fixed report: live GitHub identity/default branch/ref SHA; origin, local branch and HEAD; complete status including ignored/untracked paths; worktree registrations; nearest `AGENTS.md` policy; environment-file presence; verdict and evidence.
+- Missing evidence means “unverified,” never “safe.” The orchestrator directly verifies every proposed candidate before editing. Use one writer per repository and one owner per shared file; delegated changes must be narrowly scoped and reviewed by the orchestrator before commit.
+- Branch or worktree recovery/cleanup is separate from environment alignment and requires explicit user direction after PR state, worktree registrations, reflogs, and commit reachability are checked. Never infer deletion safety from a remote branch being absent.
 ## Context and verified inventory
 - Home environment config: `/workspace/home`, local `main`, commit `7609889`, no remote.
 - Live GitHub inventory: 148 repositories (140 RogerNavelsaker, 8 NacoSolutions); 4 are GitHub-archived (`RogerNavelsaker/trellis`, `RogerNavelsaker/pi-os-eco`, `NacoSolutions/modern-cli-mcp`, `NacoSolutions/senshac`), leaving 144 GitHub-active. The user-designated `RogerNavelsaker/Repositories` repo is not GitHub-archived but its local workspace checkout is preserved as archived; exclude that checkout from rollout, leaving 143 active rollout targets.
@@ -27,6 +36,15 @@ Use `/workspace/home/devenv.base.nix` as the shared Devenv base for all 143 acti
 - Completed local integration: 68 of the 143 active rollout targets; 75 remain (62 `nixpkg-*` packages plus `linehash`, `openai-oauth`, `pi-volition`, `pi-lossless`, `terrarium`, and `singularity-container-packaging`); see [integration ledger](all-owner-environments-integrated.md) for branches, commits, smoke gates, and path migration. All package `main` checkouts are clean and one commit ahead of origin. Non-package local metadata commits: pi-lossless `main` is one ahead; terrarium `main` is one ahead for its closed Seed; singularity `main` is three ahead for Seeds/Mulch metadata. The linehash, openai-oauth, pi-volition, terrarium, and singularity task worktrees are clean. No pushes.
 - Live archive-status refresh: GitHub marks four repos archived (listed above); `modern-cli-mcp` and `senshac` have no owner-root checkout. Direct checks found no safe target among eight additional Roger repos (`bash-boilerplate`, `graft`, and six `grove-*` repos): each has uncommitted user changes, and `bash-boilerplate` is also behind live `main`.
 - Naco preflight found no safe target among its six local repos. `senshac-content` and `senshac-web` are 13/12 commits behind live `main`; `senshac-media-runner` has a modified `.envrc`; `senshac-runner` has a modified `devenv.lock`; `senshac-workspace` is four commits behind with tracked edits and ignored local environment files. `senshac-infra` is clean/current on `main`, but its existing task worktree has uncommitted Seeds/Devenv changes, its custom environment is already present, and a prior worktree-add attempt failed on missing Seeds objects. Preserve all existing work.
+
+## Recovery and layout audit hold — 2026-11-17
+
+- A read-only owner-root scan to depth five found 55 `.git.*` and 2 `.wt-*` worktree directories, all under NacoSolutions. This is a path snapshot, not a complete provenance audit; do not move them based on the name alone.
+- The six `.git.chore-layered-devenv-dx` worktrees are still registered and dirty, with their local branch refs present. Preserve them: content/infra/runner have modified `.seeds/issues.jsonl` and `devenv.yaml`; media-runner/web have modified `.seeds/issues.jsonl` and untracked `devenv.yaml`; workspace has modified `.seeds/issues.jsonl`, untracked `docs/plans/layered-devenv-dx.md` and `scripts/dx`, and ignored `repos/`.
+- Across six Naco repositories, the current local/live-remote/GitHub PR comparison found 368 merged-PR head records whose branch names are absent from both local and live remote refs, and 33 closed-unmerged PR heads absent from both. These counts do not establish who removed a ref or when.
+- For the 33 closed-unmerged heads, 20 commit objects are present locally. The other 13 are still reachable from GitHub `refs/pull/<number>/head`; each ref SHA matched the GitHub PR API SHA. No branch or worktree was restored, removed, moved, or pruned during this audit.
+- Recorded earlier local cleanup: `nixpkg-antigravity/chore/home-env-stack` (`c452a76`) was cherry-picked into `main` as `771a4ad` before its task branch/worktree was removed, so its change remains in `main`. A separate `senshac-infra/chore/home-env-stack` worktree-add attempt failed at existing `main` SHA `a99fc81`; its temporary branch was deleted and no checkout or unique commit resulted.
+- Hold all hidden-path migrations and branch recovery/cleanup until each affected worktree, repository policy, PR disposition, and commit reachability is reconciled and the user explicitly directs any destructive action.
 
 ## Rollout steps
 1. **Reconcile targets — in progress.** The 148-repository GitHub inventory is verified; live GitHub reports 144 unarchived repos, and the user-designated `Repositories` local checkout remains excluded from rollout, leaving 143 targets. 68 are integrated and 75 remain unintegrated; owner-root checkout mapping and per-repo policy/environment reconciliation are still incomplete. Continue excluding the four GitHub-archived repos, the archived `Repositories` checkout, and external-origin checkouts.
