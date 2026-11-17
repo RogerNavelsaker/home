@@ -21,7 +21,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
   - Checkout: `/workspace/RogerNavelsaker/pi-mnemosyne` — branch `fix/auto-retain-non-string-prompt`.
 - [pi-nushell-guidance](https://github.com/RogerNavelsaker/pi-nushell-guidance) — private; default branch: `main`.
   - Local status: no checkout found in the owner-root scan (remote-only in the inventory).
-- [pi-os-eco](https://github.com/RogerNavelsaker/pi-os-eco) — public; default branch: `main`.
+- [pi-os-eco](https://github.com/RogerNavelsaker/pi-os-eco) — public; default branch: `main`; archived on GitHub.
   - Checkout: `/workspace/RogerNavelsaker/pi-os-eco` — branch `rn/session-kind-gating`.
 - [pi-toolflow](https://github.com/RogerNavelsaker/pi-toolflow) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/pi-toolflow` — branch `main`.
@@ -35,7 +35,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
   - Checkout: `/workspace/RogerNavelsaker/second-brain` — branch `trunk`.
 - [toolflow-mcp](https://github.com/RogerNavelsaker/toolflow-mcp) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/toolflow-mcp` — branch `main`.
-- [trellis](https://github.com/RogerNavelsaker/trellis) — public; default branch: `main`.
+- [trellis](https://github.com/RogerNavelsaker/trellis) — public; default branch: `main`; archived on GitHub.
   - Checkout: `/workspace/RogerNavelsaker/trellis` — branch `main`.
 - [upstream](https://github.com/RogerNavelsaker/upstream) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/upstream` — branch `main`.

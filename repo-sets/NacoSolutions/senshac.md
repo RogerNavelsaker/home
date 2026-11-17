@@ -2,9 +2,9 @@
 
 GitHub inventory and visibility checked 2026-11-17. Local checkout paths below are the paths observed in the owner-root scan; this is not a complete worktree registry. Do not move existing checkouts based on this snapshot.
 
-- [modern-cli-mcp](https://github.com/NacoSolutions/modern-cli-mcp) — private; default branch: `main`.
+- [modern-cli-mcp](https://github.com/NacoSolutions/modern-cli-mcp) — private; default branch: `main`; archived on GitHub.
   - Local status: no checkout found in the owner-root scan (remote-only in the inventory).
-- [senshac](https://github.com/NacoSolutions/senshac) — public; default branch: `main`.
+- [senshac](https://github.com/NacoSolutions/senshac) — public; default branch: `main`; archived on GitHub.
   - Local status: no checkout found in the owner-root scan (remote-only in the inventory).
 - [senshac-content](https://github.com/NacoSolutions/senshac-content) — public; default branch: `main`.
   - Checkout: `/workspace/NacoSolutions/senshac-content/main` — branch `main`.
