@@ -7,9 +7,11 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [mini-volition](https://github.com/RogerNavelsaker/mini-volition) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/mini-volition` — branch `main`.
 - [openai-oauth](https://github.com/RogerNavelsaker/openai-oauth) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/openai-oauth` — branch `fix/oci-deps-hash-after-atomic-persistence`.
-  - Checkout: `/workspace/RogerNavelsaker/openai-oauth-dependency-bumps` — branch `chore/all-dependency-bumps`.
-  - Checkout: `/workspace/RogerNavelsaker/openai-oauth-tailnet-ui` — branch `feat/oauth-ui-auth-metadata`.
+  - Checkout: `/workspace/RogerNavelsaker/openai-oauth/main` — branch `main` (updated from `origin/main`).
+  - Checkout: `/workspace/RogerNavelsaker/openai-oauth/fix/oci-deps-hash-after-atomic-persistence` — branch `fix/oci-deps-hash-after-atomic-persistence`.
+  - Checkout: `/workspace/RogerNavelsaker/openai-oauth/chore/all-dependency-bumps` — branch `chore/all-dependency-bumps`.
+  - Checkout: `/workspace/RogerNavelsaker/openai-oauth/feat/oauth-ui-auth-metadata` — branch `feat/oauth-ui-auth-metadata`.
+  - Five older registered worktrees still point to missing `/home/rona/workspace/...` paths and remain prunable; registrations were preserved, not pruned.
 - [pi-cot](https://github.com/RogerNavelsaker/pi-cot) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/pi-cot` — branch `feat/cot-learn`.
 - [pi-lossless](https://github.com/RogerNavelsaker/pi-lossless) — public; default branch: `main`.

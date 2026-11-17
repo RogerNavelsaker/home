@@ -11,7 +11,8 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [graft](https://github.com/RogerNavelsaker/graft) — private; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/graft` — branch `main`.
 - [linehash](https://github.com/RogerNavelsaker/linehash) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/linehash` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/linehash/main` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/linehash/chore/home-env-stack` — branch `chore/home-env-stack`.
 - [tailnet-gateway](https://github.com/RogerNavelsaker/tailnet-gateway) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/tailnet-gateway` — branch `main`.
 - [terrarium](https://github.com/RogerNavelsaker/terrarium) — public; default branch: `main`.

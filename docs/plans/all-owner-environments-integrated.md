@@ -3,12 +3,13 @@
 Local-only progress record for the all-owner rollout. No changes were pushed.
 
 
-**Checkout path migration:** All 40 `nixpkg-*` primary-only checkouts now live at `<repo>/main`. HEADs, `main` branch, clean status, single-worktree registrations, and ignored-path listings matched before and after each move; all 40 passed the Devenv smoke gate after relocation. No multi-worktree primary has been moved.
+**Checkout path migration:** All 40 `nixpkg-*` primary-only checkouts now live at `<repo>/main`; HEADs, clean status, ignored paths, registrations, and post-move Devenv gates matched. `linehash` now has its primary at `linehash/main` and integration worktree at `linehash/chore/home-env-stack`; both checkouts' HEADs, status, ignored paths, and registrations matched, and its Devenv smoke plus 30 Rust tests passed.
+**OpenAI OAuth:** The primary and two active linked worktrees now live under `openai-oauth/<branch>`. The user-owned untracked plan and all ignored-path sets (including ~30K ignored files per checkout) were preserved. Local `main` was a strict ancestor of freshly fetched `origin/main` and fast-forwarded 43 commits; clean `main` was created at `bfadded`. Five missing/prunable registrations remain unchanged. The user Worktrunk config has a project-specific `{{ repo_path }}/../../{{ branch }}` path override; no pushes.
 
-Completed integrations: 41 repositories. The 40 `nixpkg-*` repos are on `main` under the workspace main-only packaging policy; `linehash` is on `chore/home-env-stack`. All package commits are locally one commit ahead of origin and their worktrees are clean. The Home core module currently lives at `/workspace/home/devenv.base.nix`.
+Completed integrations: 41 repositories. The 40 `nixpkg-*` repos are on `main` under the workspace main-only packaging policy; `linehash/main` is the default checkout, with `linehash/chore/home-env-stack` as the integration worktree. All package commits are locally one commit ahead of origin and their worktrees are clean. The Home core module currently lives at `/workspace/home/devenv.base.nix`.
 
 Package verification gate: `devenv shell -- bash -c 'git --version; direnv --version; printenv REPOS_ROOT'` — passed for all 40 package repos (Git 2.56.0, direnv 2.38.2, `REPOS_ROOT=/workspace`).
-Linehash verification: `devenv shell -- bash -c 'git --version; printenv REPOS_ROOT'` and `cargo test` — passed (30 tests across the two bin targets).
+Linehash verification: `devenv shell -- bash -c 'git --version; direnv --version; printenv REPOS_ROOT'` and `cargo test` — passed (30 tests across the two bin targets).
 
 | Repository | Branch | Commit | Verification |
 |---|---|---|---|
