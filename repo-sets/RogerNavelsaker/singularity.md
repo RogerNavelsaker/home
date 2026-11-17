@@ -9,7 +9,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [singularity-agent-runtime](https://github.com/RogerNavelsaker/singularity-agent-runtime) — private; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/singularity-agent-runtime` — branch `main`.
 - [singularity-container-packaging](https://github.com/RogerNavelsaker/singularity-container-packaging) — private; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/singularity-container-packaging` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/singularity-container-packaging/main` — branch `main`.
 - [singularity-dashboard](https://github.com/RogerNavelsaker/singularity-dashboard) — private; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/singularity-dashboard` — branch `main`.
 - [singularity-deployment](https://github.com/RogerNavelsaker/singularity-deployment) — private; default branch: `main`.
