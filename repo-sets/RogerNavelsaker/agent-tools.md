@@ -11,6 +11,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
   - Checkout: `/workspace/RogerNavelsaker/openai-oauth/fix/oci-deps-hash-after-atomic-persistence` — branch `fix/oci-deps-hash-after-atomic-persistence`.
   - Checkout: `/workspace/RogerNavelsaker/openai-oauth/chore/all-dependency-bumps` — branch `chore/all-dependency-bumps`.
   - Checkout: `/workspace/RogerNavelsaker/openai-oauth/feat/oauth-ui-auth-metadata` — branch `feat/oauth-ui-auth-metadata`.
+  - Checkout: `/workspace/RogerNavelsaker/openai-oauth/chore/home-env-stack` — branch `chore/home-env-stack` (local Devenv integration commit `1d9e21b`).
   - Five older registered worktrees still point to missing `/home/rona/workspace/...` paths and remain prunable; registrations were preserved, not pruned.
 - [pi-cot](https://github.com/RogerNavelsaker/pi-cot) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/pi-cot` — branch `feat/cot-learn`.

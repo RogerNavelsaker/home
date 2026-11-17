@@ -29,7 +29,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [nixpkg-cass-memory-system](https://github.com/RogerNavelsaker/nixpkg-cass-memory-system) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-cass-memory-system/main` — branch `main`.
 - [nixpkg-caveman](https://github.com/RogerNavelsaker/nixpkg-caveman) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-caveman` — branch `main`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-caveman/main` — branch `main`.
 - [nixpkg-claude-code](https://github.com/RogerNavelsaker/nixpkg-claude-code) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-claude-code/main` — branch `main`.
 - [nixpkg-cloudflare-cli](https://github.com/RogerNavelsaker/nixpkg-cloudflare-cli) — public; default branch: `main`.
