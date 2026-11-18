@@ -69,7 +69,8 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [nixpkg-gridcraft](https://github.com/RogerNavelsaker/nixpkg-gridcraft) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-gridcraft` — branch `main`.
 - [nixpkg-headroom](https://github.com/RogerNavelsaker/nixpkg-headroom) — public; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/nixpkg-headroom` — branch `fix/headroom-ast-grep-cli`.
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-headroom/fix/headroom-ast-grep-cli` — branch `fix/headroom-ast-grep-cli` (preserved clean feature branch).
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-headroom/main` — branch `main` (local integration commit `c75b4ce`; no push).
 - [nixpkg-herdr](https://github.com/RogerNavelsaker/nixpkg-herdr) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-herdr/main` — branch `main`.
 - [nixpkg-infisical](https://github.com/RogerNavelsaker/nixpkg-infisical) — private; default branch: `main`.
