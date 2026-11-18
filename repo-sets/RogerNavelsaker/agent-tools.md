@@ -18,7 +18,9 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [pi-lossless](https://github.com/RogerNavelsaker/pi-lossless) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/pi-lossless/main` — branch `main`.
 - [pi-mnemosyne](https://github.com/RogerNavelsaker/pi-mnemosyne) — private; default branch: `main`.
-  - Checkout: `/workspace/RogerNavelsaker/pi-mnemosyne` — branch `fix/auto-retain-non-string-prompt`.
+  - Checkout: `/workspace/RogerNavelsaker/pi-mnemosyne/fix/auto-retain-non-string-prompt` — branch `fix/auto-retain-non-string-prompt` (preserved clean feature branch).
+  - Checkout: `/workspace/RogerNavelsaker/pi-mnemosyne/main` — branch `main` (live default).
+  - Checkout: `/workspace/RogerNavelsaker/pi-mnemosyne/chore/home-env-stack` — branch `chore/home-env-stack` (local integration commit `8025bd1`).
 - [pi-nushell-guidance](https://github.com/RogerNavelsaker/pi-nushell-guidance) — private; default branch: `main`.
   - Local status: no checkout found in the owner-root scan (remote-only in the inventory).
 - [pi-os-eco](https://github.com/RogerNavelsaker/pi-os-eco) — public; default branch: `main`; archived on GitHub.
