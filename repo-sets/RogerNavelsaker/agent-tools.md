@@ -22,7 +22,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
   - Checkout: `/workspace/RogerNavelsaker/pi-mnemosyne/main` — branch `main` (live default).
   - Checkout: `/workspace/RogerNavelsaker/pi-mnemosyne/chore/home-env-stack` — branch `chore/home-env-stack` (local integration commit `8025bd1`).
 - [pi-nushell-guidance](https://github.com/RogerNavelsaker/pi-nushell-guidance) — private; default branch: `main`.
-  - Local status: no checkout found in the owner-root scan (remote-only in the inventory).
+  - Checkout: `/workspace/RogerNavelsaker/pi-nushell-guidance/main` — branch `main` (local integration commit `8239efc`; no push).
 - [pi-os-eco](https://github.com/RogerNavelsaker/pi-os-eco) — public; default branch: `main`; archived on GitHub.
   - Checkout: `/workspace/RogerNavelsaker/pi-os-eco` — branch `rn/session-kind-gating`.
 - [pi-toolflow](https://github.com/RogerNavelsaker/pi-toolflow) — public; default branch: `main`.
