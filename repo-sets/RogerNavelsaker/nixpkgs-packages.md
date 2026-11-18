@@ -9,7 +9,7 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
 - [nixpkg-automated-plan-reviser-pro](https://github.com/RogerNavelsaker/nixpkg-automated-plan-reviser-pro) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-automated-plan-reviser-pro/main` — branch `main`.
 - [nixpkg-aweb](https://github.com/RogerNavelsaker/nixpkg-aweb) — public; default branch: `main`.
-  - Local status: no checkout found in the owner-root scan (remote-only in the inventory).
+  - Checkout: `/workspace/RogerNavelsaker/nixpkg-aweb/main` — branch `main` (local integration commit `b607b4b`; no push).
 - [nixpkg-beads-rust](https://github.com/RogerNavelsaker/nixpkg-beads-rust) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nixpkg-beads-rust/main` — branch `main`.
 - [nixpkg-beads-viewer](https://github.com/RogerNavelsaker/nixpkg-beads-viewer) — public; default branch: `main`.
