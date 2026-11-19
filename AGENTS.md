@@ -29,13 +29,25 @@ Home's `.envrc` uses `use devenv`. Automatic direnv activation also requires a h
 ## Shared skills
 
 Home Repo skills live under `.agents/skills/`. Keep supporting files with their skill and use paths relative to the skill directory.
+## Coordinator operating model
+
+Pi started from Home Repo coordinates work across local repositories; it is not the implementation checkout for those projects.
+
+- Inspect other project checkouts read-only: identify the repo, read its nearest `AGENTS.md`, inspect Git state and relevant files, and report findings. Do not edit, stage, commit, or otherwise mutate another project's checkout from the coordinator session.
+- For implementation, dispatch a bounded task to an agent operating in a task worktree within the target project. Follow that project's branch/worktree policy and checkout layout. Never create a task branch or worktree in a different repository on the target project's behalf if its policy or tooling says otherwise.
+- Keep worker scopes disjoint where possible. Give each worker the target repo, branch/worktree, desired outcome, constraints, and verification gate. Require it to preserve pre-existing work and report changed paths, tests, and commit/PR status.
+- Review worker results from the coordinator using read-only inspection. Check the diff and verification evidence against the request and the target repo's instructions; request corrections through the worker rather than editing its checkout.
+- If work cannot be safely delegated to a target-project worktree, stop and ask for direction rather than writing in the shared checkout.
+
+## Shared skills
+
+Home Repo skills live under `.agents/skills/`. Keep supporting files with each skill and use paths relative to the skill directory.
 
 ## Working safely
 
 Before editing another repository, read its nearest `AGENTS.md` and inspect its Git status, including staged and untracked changes. Preserve pre-existing work and use that repository’s environment and verification gate.
 
 Commit only task-owned changes after verification. Do not push or create a remote unless explicitly requested. Keep secrets and local-only state out of the Home Repo.
-
 ## Cross-repository standardization
 
 - For non-bare repositories, new default checkouts and worktrees use `/workspace/<owner>/<repo>/<branch>/`; branch worktrees are siblings of the default checkout. Do not create hidden `.git.*` or `.wt-*` worktree paths. If repository-specific `AGENTS.md` conflicts with this layout, stop and ask the user; do not create an alternate path without explicit approval.
