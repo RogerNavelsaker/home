@@ -21,7 +21,7 @@
       "inputs": {
         "flake-parts": "flake-parts",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-burrow",
           "nixpkgs"
         ],
@@ -46,7 +46,7 @@
       "inputs": {
         "flake-parts": "flake-parts_10",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-terrarium",
           "nixpkgs"
         ],
@@ -71,7 +71,7 @@
       "inputs": {
         "flake-parts": "flake-parts_11",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-trellis",
           "nixpkgs"
         ],
@@ -96,7 +96,7 @@
       "inputs": {
         "flake-parts": "flake-parts_12",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-warren",
           "nixpkgs"
         ],
@@ -121,7 +121,7 @@
       "inputs": {
         "flake-parts": "flake-parts_2",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-canopy",
           "nixpkgs"
         ],
@@ -146,7 +146,7 @@
       "inputs": {
         "flake-parts": "flake-parts_3",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-cass-memory-system",
           "nixpkgs"
         ],
@@ -171,7 +171,7 @@
       "inputs": {
         "flake-parts": "flake-parts_4",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-mulch",
           "nixpkgs"
         ],
@@ -196,7 +196,7 @@
       "inputs": {
         "flake-parts": "flake-parts_5",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-officeparser",
           "nixpkgs"
         ],
@@ -221,7 +221,7 @@
       "inputs": {
         "flake-parts": "flake-parts_6",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-pi-coding-agent",
           "nixpkgs"
         ],
@@ -246,7 +246,7 @@
       "inputs": {
         "flake-parts": "flake-parts_7",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-plot",
           "nixpkgs"
         ],
@@ -271,7 +271,7 @@
       "inputs": {
         "flake-parts": "flake-parts_8",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-sapling",
           "nixpkgs"
         ],
@@ -296,7 +296,7 @@
       "inputs": {
         "flake-parts": "flake-parts_9",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-seeds",
           "nixpkgs"
         ],
@@ -320,12 +320,12 @@
     "canopy": {
       "inputs": {
         "bun2nix": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-warren",
           "bun2nix"
         ],
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-warren",
           "nixpkgs"
         ]
@@ -398,7 +398,7 @@
     "flake-parts": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-burrow",
           "bun2nix",
           "nixpkgs"
@@ -421,7 +421,7 @@
     "flake-parts_10": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-terrarium",
           "bun2nix",
           "nixpkgs"
@@ -444,7 +444,7 @@
     "flake-parts_11": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-trellis",
           "bun2nix",
           "nixpkgs"
@@ -467,7 +467,7 @@
     "flake-parts_12": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-warren",
           "bun2nix",
           "nixpkgs"
@@ -490,7 +490,7 @@
     "flake-parts_2": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-canopy",
           "bun2nix",
           "nixpkgs"
@@ -513,7 +513,7 @@
     "flake-parts_3": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-cass-memory-system",
           "bun2nix",
           "nixpkgs"
@@ -536,7 +536,7 @@
     "flake-parts_4": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-mulch",
           "bun2nix",
           "nixpkgs"
@@ -559,7 +559,7 @@
     "flake-parts_5": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-officeparser",
           "bun2nix",
           "nixpkgs"
@@ -582,7 +582,7 @@
     "flake-parts_6": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-pi-coding-agent",
           "bun2nix",
           "nixpkgs"
@@ -605,7 +605,7 @@
     "flake-parts_7": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-plot",
           "bun2nix",
           "nixpkgs"
@@ -628,7 +628,7 @@
     "flake-parts_8": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-sapling",
           "bun2nix",
           "nixpkgs"
@@ -651,7 +651,7 @@
     "flake-parts_9": {
       "inputs": {
         "nixpkgs-lib": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-seeds",
           "bun2nix",
           "nixpkgs"
@@ -939,7 +939,7 @@
       "inputs": {
         "flake-utils": "flake-utils",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -960,7 +960,7 @@
     "nixpkg-authelia": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -981,7 +981,7 @@
     "nixpkg-automated-plan-reviser-pro": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1002,7 +1002,7 @@
     "nixpkg-beads-rust": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1023,7 +1023,7 @@
     "nixpkg-beads-viewer": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1044,7 +1044,7 @@
     "nixpkg-beeper-desktop-cli": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "utils": "utils"
@@ -1067,7 +1067,7 @@
       "inputs": {
         "bifrost-src": "bifrost-src",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1090,7 +1090,7 @@
         "flake-utils": "flake-utils_2",
         "mics-skills": "mics-skills",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1112,7 +1112,7 @@
       "inputs": {
         "bun2nix": "bun2nix",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1133,7 +1133,7 @@
     "nixpkg-cadcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1155,7 +1155,7 @@
       "inputs": {
         "bun2nix": "bun2nix_2",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1177,7 +1177,7 @@
       "inputs": {
         "bun2nix": "bun2nix_3",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1199,7 +1199,7 @@
       "inputs": {
         "flake-utils": "flake-utils_3",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1220,7 +1220,7 @@
     "nixpkg-claude-code": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1241,7 +1241,7 @@
     "nixpkg-cloudflare-cli": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "utils": "utils_2"
@@ -1263,7 +1263,7 @@
     "nixpkg-codex": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1284,7 +1284,7 @@
     "nixpkg-coding-agent-account-manager": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1305,7 +1305,7 @@
     "nixpkg-coding-agent-session-search": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1327,7 +1327,7 @@
       "inputs": {
         "crawl4ai-src": "crawl4ai-src",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "pyproject-build-systems": "pyproject-build-systems",
@@ -1351,7 +1351,7 @@
     "nixpkg-crawlberg": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1372,7 +1372,7 @@
     "nixpkg-cross-agent-session-resumer": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1393,7 +1393,7 @@
     "nixpkg-deckcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1414,7 +1414,7 @@
     "nixpkg-designcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1435,7 +1435,7 @@
     "nixpkg-destructive-command-guard": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1457,7 +1457,7 @@
       "inputs": {
         "docling-serve-src": "docling-serve-src",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "pyproject-build-systems": "pyproject-build-systems_2",
@@ -1481,7 +1481,7 @@
     "nixpkg-effectcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1503,7 +1503,7 @@
       "inputs": {
         "flake-utils": "flake-utils_4",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1524,7 +1524,7 @@
     "nixpkg-figcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1545,7 +1545,7 @@
     "nixpkg-filmcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1567,7 +1567,7 @@
       "inputs": {
         "flake-utils": "flake-utils_5",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1591,7 +1591,7 @@
         "gemini-cli-nightly-src": "gemini-cli-nightly-src",
         "gemini-cli-stable-src": "gemini-cli-stable-src",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1612,7 +1612,7 @@
     "nixpkg-gridcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1634,7 +1634,7 @@
       "inputs": {
         "flake-utils": "flake-utils_6",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1673,7 +1673,7 @@
     "nixpkg-knip": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "utils": "utils_3"
@@ -1695,7 +1695,7 @@
     "nixpkg-lean-ctl": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1716,7 +1716,7 @@
     "nixpkg-lean-ctx": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "utils": "utils_4"
@@ -1738,7 +1738,7 @@
     "nixpkg-lightcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1761,7 +1761,7 @@
         "flake-utils": "flake-utils_7",
         "linehash-src": "linehash-src",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1783,7 +1783,7 @@
       "inputs": {
         "litellm-src": "litellm-src",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "pyproject-build-systems": "pyproject-build-systems_3",
@@ -1807,7 +1807,7 @@
     "nixpkg-mcp-agent-mail-rust": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "rust-overlay": "rust-overlay_2"
@@ -1829,7 +1829,7 @@
     "nixpkg-meta-skill": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1850,7 +1850,7 @@
     "nixpkg-mnemosyne": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1872,7 +1872,7 @@
       "inputs": {
         "bun2nix": "bun2nix_4",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1893,7 +1893,7 @@
     "nixpkg-named-tmux-manager": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1914,7 +1914,7 @@
     "nixpkg-nebula-commander": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1935,7 +1935,7 @@
     "nixpkg-nebula-gateway": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1956,7 +1956,7 @@
     "nixpkg-nebula-lighthouse": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1978,7 +1978,7 @@
       "inputs": {
         "bun2nix": "bun2nix_5",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -1999,7 +1999,7 @@
     "nixpkg-openbao": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2020,7 +2020,7 @@
     "nixpkg-pdfcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2041,7 +2041,7 @@
     "nixpkg-photocraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2062,7 +2062,7 @@
     "nixpkg-pi-bolt": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2084,7 +2084,7 @@
       "inputs": {
         "bun2nix": "bun2nix_6",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2105,7 +2105,7 @@
     "nixpkg-pi-coding-agent-rust": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2126,7 +2126,7 @@
     "nixpkg-pi-compression-proxy": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2148,7 +2148,7 @@
       "inputs": {
         "bun2nix": "bun2nix_7",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2169,7 +2169,7 @@
     "nixpkg-postgresql": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2190,7 +2190,7 @@
     "nixpkg-process-triage": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2211,7 +2211,7 @@
     "nixpkg-repo-updater": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2233,7 +2233,7 @@
       "inputs": {
         "bun2nix": "bun2nix_8",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2254,7 +2254,7 @@
     "nixpkg-searxng": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2276,7 +2276,7 @@
       "inputs": {
         "bun2nix": "bun2nix_9",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2297,7 +2297,7 @@
     "nixpkg-simultaneous-launch-button": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2318,7 +2318,7 @@
     "nixpkg-smallstep-ca": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2339,7 +2339,7 @@
     "nixpkg-soundcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2361,7 +2361,7 @@
       "inputs": {
         "bun2nix": "bun2nix_10",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2382,7 +2382,7 @@
     "nixpkg-tinacms-cli": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "utils": "utils_5"
@@ -2404,7 +2404,7 @@
     "nixpkg-toon-rust": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2426,7 +2426,7 @@
       "inputs": {
         "bun2nix": "bun2nix_11",
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2447,7 +2447,7 @@
     "nixpkg-ultimate-bug-scanner": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2468,7 +2468,7 @@
     "nixpkg-valkey": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2489,7 +2489,7 @@
     "nixpkg-vaultwarden": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2510,7 +2510,7 @@
     "nixpkg-vectorcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2533,29 +2533,29 @@
         "bun2nix": "bun2nix_12",
         "canopy": "canopy",
         "mulch": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-mulch"
         ],
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ],
         "pi-coding-agent": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-pi-coding-agent"
         ],
         "plot": "plot",
         "sapling": "sapling",
         "seeds": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-seeds"
         ],
         "terrarium": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-terrarium"
         ],
         "trellis": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-trellis"
         ]
       },
@@ -2576,7 +2576,7 @@
     "nixpkg-wordcraft": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2597,7 +2597,7 @@
     "nixpkg-xberg": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkgs"
         ]
       },
@@ -2631,7 +2631,246 @@
         "type": "github"
       }
     },
-    "nixpkgs-meta": {
+    "nixpkgs_2": {
+      "locked": {
+        "lastModified": 1789006805,
+        "narHash": "sha256-xB8mKMOx1IA9vTDNLmJZ6n4wCMq/cuWBBOzGCRnqxrU=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "8ce4ef6cb6f871616146b9fe26d2a5ae594e94fe",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_3": {
+      "locked": {
+        "lastModified": 1779911860,
+        "narHash": "sha256-ubcLAcKBDCZjhxw/kH5DL5GdBZQdzLqpkTe7HonvJVs=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "c0a89c379b4ac67c7b13b051ddbd4e0dbc9b0eaf",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "nixpkgs_4": {
+      "locked": {
+        "lastModified": 1744536153,
+        "narHash": "sha256-awS2zRgF4uTwrOKwwiJcByDzDOdo3Q1rPZbiHQg/N38=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "18dd725c29603f582cf1900e0d25f9f1063dbf11",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixpkgs-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "plot": {
+      "inputs": {
+        "bun2nix": [
+          "roger-navelsaker",
+          "nixpkg-warren",
+          "bun2nix"
+        ],
+        "nixpkgs": [
+          "roger-navelsaker",
+          "nixpkg-warren",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791453028,
+        "narHash": "sha256-dDU8uOEObo5cxccYZkhsEvc/wK14lqi2PT/Phi4L4is=",
+        "owner": "RogerNavelsaker",
+        "repo": "nixpkg-plot",
+        "rev": "c1af0ea29fad379b1eadaecbd08c440c2041bbf5",
+        "type": "github"
+      },
+      "original": {
+        "owner": "RogerNavelsaker",
+        "repo": "nixpkg-plot",
+        "type": "github"
+      }
+    },
+    "pyproject-build-systems": {
+      "inputs": {
+        "nixpkgs": [
+          "roger-navelsaker",
+          "nixpkg-crawl4ai",
+          "nixpkgs"
+        ],
+        "pyproject-nix": [
+          "roger-navelsaker",
+          "nixpkg-crawl4ai",
+          "pyproject-nix"
+        ],
+        "uv2nix": [
+          "roger-navelsaker",
+          "nixpkg-crawl4ai",
+          "uv2nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792499785,
+        "narHash": "sha256-mGOkvueuMGSRiD75ccxFzfEvSlIU9ztjFluHMKOtogY=",
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "rev": "a17819c85163988e063806ffc4f6d2716bc8ead8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "type": "github"
+      }
+    },
+    "pyproject-build-systems_2": {
+      "inputs": {
+        "nixpkgs": [
+          "roger-navelsaker",
+          "nixpkg-docling",
+          "nixpkgs"
+        ],
+        "pyproject-nix": [
+          "roger-navelsaker",
+          "nixpkg-docling",
+          "pyproject-nix"
+        ],
+        "uv2nix": [
+          "roger-navelsaker",
+          "nixpkg-docling",
+          "uv2nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792499785,
+        "narHash": "sha256-mGOkvueuMGSRiD75ccxFzfEvSlIU9ztjFluHMKOtogY=",
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "rev": "a17819c85163988e063806ffc4f6d2716bc8ead8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "type": "github"
+      }
+    },
+    "pyproject-build-systems_3": {
+      "inputs": {
+        "nixpkgs": [
+          "roger-navelsaker",
+          "nixpkg-litellm",
+          "nixpkgs"
+        ],
+        "pyproject-nix": [
+          "roger-navelsaker",
+          "nixpkg-litellm",
+          "pyproject-nix"
+        ],
+        "uv2nix": [
+          "roger-navelsaker",
+          "nixpkg-litellm",
+          "uv2nix"
+        ]
+      },
+      "locked": {
+        "lastModified": 1792499785,
+        "narHash": "sha256-mGOkvueuMGSRiD75ccxFzfEvSlIU9ztjFluHMKOtogY=",
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "rev": "a17819c85163988e063806ffc4f6d2716bc8ead8",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "build-system-pkgs",
+        "rev": "a17819c85163988e063806ffc4f6d2716bc8ead8",
+        "type": "github"
+      }
+    },
+    "pyproject-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "roger-navelsaker",
+          "nixpkg-crawl4ai",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791657700,
+        "narHash": "sha256-vcCAvhtA7hG+/gOge29hYHy7I/dLkIsr5nLx4sFEQic=",
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "rev": "ddc400a6883b042646d0940e65971bb7f7e96107",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "type": "github"
+      }
+    },
+    "pyproject-nix_2": {
+      "inputs": {
+        "nixpkgs": [
+          "roger-navelsaker",
+          "nixpkg-docling",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791657700,
+        "narHash": "sha256-vcCAvhtA7hG+/gOge29hYHy7I/dLkIsr5nLx4sFEQic=",
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "rev": "ddc400a6883b042646d0940e65971bb7f7e96107",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "type": "github"
+      }
+    },
+    "pyproject-nix_3": {
+      "inputs": {
+        "nixpkgs": [
+          "roger-navelsaker",
+          "nixpkg-litellm",
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1791657700,
+        "narHash": "sha256-vcCAvhtA7hG+/gOge29hYHy7I/dLkIsr5nLx4sFEQic=",
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "rev": "ddc400a6883b042646d0940e65971bb7f7e96107",
+        "type": "github"
+      },
+      "original": {
+        "owner": "pyproject-nix",
+        "repo": "pyproject.nix",
+        "rev": "ddc400a6883b042646d0940e65971bb7f7e96107",
+        "type": "github"
+      }
+    },
+    "roger-navelsaker": {
       "inputs": {
         "nixpkg-antigravity": "nixpkg-antigravity",
         "nixpkg-authelia": "nixpkg-authelia",
@@ -2715,255 +2954,16 @@
         ]
       },
       "locked": {
-        "lastModified": 1793957845,
-        "narHash": "sha256-+HYk4ylwqAHjvOwPmXNFto44A/UShF7eSSxE2uJTlRI=",
+        "lastModified": 1795109872,
+        "narHash": "sha256-Xyw4Kq07GinYEcq54oLKnK9Qzk2SAy/74gk9DNza4tw=",
         "owner": "RogerNavelsaker",
         "repo": "nixpkgs",
-        "rev": "7aa40d3e079893a02def5d68d7f1e4c0702582aa",
-        "type": "github"
-      },
-      "original": {
-        "owner": "RogerNavelsaker",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_2": {
-      "locked": {
-        "lastModified": 1789006805,
-        "narHash": "sha256-xB8mKMOx1IA9vTDNLmJZ6n4wCMq/cuWBBOzGCRnqxrU=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "8ce4ef6cb6f871616146b9fe26d2a5ae594e94fe",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_3": {
-      "locked": {
-        "lastModified": 1779911860,
-        "narHash": "sha256-ubcLAcKBDCZjhxw/kH5DL5GdBZQdzLqpkTe7HonvJVs=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "c0a89c379b4ac67c7b13b051ddbd4e0dbc9b0eaf",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixos-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "nixpkgs_4": {
-      "locked": {
-        "lastModified": 1744536153,
-        "narHash": "sha256-awS2zRgF4uTwrOKwwiJcByDzDOdo3Q1rPZbiHQg/N38=",
-        "owner": "NixOS",
-        "repo": "nixpkgs",
-        "rev": "18dd725c29603f582cf1900e0d25f9f1063dbf11",
-        "type": "github"
-      },
-      "original": {
-        "owner": "NixOS",
-        "ref": "nixpkgs-unstable",
-        "repo": "nixpkgs",
-        "type": "github"
-      }
-    },
-    "plot": {
-      "inputs": {
-        "bun2nix": [
-          "nixpkgs-meta",
-          "nixpkg-warren",
-          "bun2nix"
-        ],
-        "nixpkgs": [
-          "nixpkgs-meta",
-          "nixpkg-warren",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1791453028,
-        "narHash": "sha256-dDU8uOEObo5cxccYZkhsEvc/wK14lqi2PT/Phi4L4is=",
-        "owner": "RogerNavelsaker",
-        "repo": "nixpkg-plot",
-        "rev": "c1af0ea29fad379b1eadaecbd08c440c2041bbf5",
+        "rev": "929494d31152559e50e473b03120b86043b18a1e",
         "type": "github"
       },
       "original": {
         "owner": "RogerNavelsaker",
-        "repo": "nixpkg-plot",
-        "type": "github"
-      }
-    },
-    "pyproject-build-systems": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-meta",
-          "nixpkg-crawl4ai",
-          "nixpkgs"
-        ],
-        "pyproject-nix": [
-          "nixpkgs-meta",
-          "nixpkg-crawl4ai",
-          "pyproject-nix"
-        ],
-        "uv2nix": [
-          "nixpkgs-meta",
-          "nixpkg-crawl4ai",
-          "uv2nix"
-        ]
-      },
-      "locked": {
-        "lastModified": 1792499785,
-        "narHash": "sha256-mGOkvueuMGSRiD75ccxFzfEvSlIU9ztjFluHMKOtogY=",
-        "owner": "pyproject-nix",
-        "repo": "build-system-pkgs",
-        "rev": "a17819c85163988e063806ffc4f6d2716bc8ead8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pyproject-nix",
-        "repo": "build-system-pkgs",
-        "type": "github"
-      }
-    },
-    "pyproject-build-systems_2": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-meta",
-          "nixpkg-docling",
-          "nixpkgs"
-        ],
-        "pyproject-nix": [
-          "nixpkgs-meta",
-          "nixpkg-docling",
-          "pyproject-nix"
-        ],
-        "uv2nix": [
-          "nixpkgs-meta",
-          "nixpkg-docling",
-          "uv2nix"
-        ]
-      },
-      "locked": {
-        "lastModified": 1792499785,
-        "narHash": "sha256-mGOkvueuMGSRiD75ccxFzfEvSlIU9ztjFluHMKOtogY=",
-        "owner": "pyproject-nix",
-        "repo": "build-system-pkgs",
-        "rev": "a17819c85163988e063806ffc4f6d2716bc8ead8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pyproject-nix",
-        "repo": "build-system-pkgs",
-        "type": "github"
-      }
-    },
-    "pyproject-build-systems_3": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-meta",
-          "nixpkg-litellm",
-          "nixpkgs"
-        ],
-        "pyproject-nix": [
-          "nixpkgs-meta",
-          "nixpkg-litellm",
-          "pyproject-nix"
-        ],
-        "uv2nix": [
-          "nixpkgs-meta",
-          "nixpkg-litellm",
-          "uv2nix"
-        ]
-      },
-      "locked": {
-        "lastModified": 1792499785,
-        "narHash": "sha256-mGOkvueuMGSRiD75ccxFzfEvSlIU9ztjFluHMKOtogY=",
-        "owner": "pyproject-nix",
-        "repo": "build-system-pkgs",
-        "rev": "a17819c85163988e063806ffc4f6d2716bc8ead8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pyproject-nix",
-        "repo": "build-system-pkgs",
-        "rev": "a17819c85163988e063806ffc4f6d2716bc8ead8",
-        "type": "github"
-      }
-    },
-    "pyproject-nix": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-meta",
-          "nixpkg-crawl4ai",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1791657700,
-        "narHash": "sha256-vcCAvhtA7hG+/gOge29hYHy7I/dLkIsr5nLx4sFEQic=",
-        "owner": "pyproject-nix",
-        "repo": "pyproject.nix",
-        "rev": "ddc400a6883b042646d0940e65971bb7f7e96107",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pyproject-nix",
-        "repo": "pyproject.nix",
-        "type": "github"
-      }
-    },
-    "pyproject-nix_2": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-meta",
-          "nixpkg-docling",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1791657700,
-        "narHash": "sha256-vcCAvhtA7hG+/gOge29hYHy7I/dLkIsr5nLx4sFEQic=",
-        "owner": "pyproject-nix",
-        "repo": "pyproject.nix",
-        "rev": "ddc400a6883b042646d0940e65971bb7f7e96107",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pyproject-nix",
-        "repo": "pyproject.nix",
-        "type": "github"
-      }
-    },
-    "pyproject-nix_3": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs-meta",
-          "nixpkg-litellm",
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1791657700,
-        "narHash": "sha256-vcCAvhtA7hG+/gOge29hYHy7I/dLkIsr5nLx4sFEQic=",
-        "owner": "pyproject-nix",
-        "repo": "pyproject.nix",
-        "rev": "ddc400a6883b042646d0940e65971bb7f7e96107",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pyproject-nix",
-        "repo": "pyproject.nix",
-        "rev": "ddc400a6883b042646d0940e65971bb7f7e96107",
+        "repo": "nixpkgs",
         "type": "github"
       }
     },
@@ -2972,13 +2972,13 @@
         "devenv": "devenv",
         "multiverse": "multiverse",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-meta": "nixpkgs-meta"
+        "roger-navelsaker": "roger-navelsaker"
       }
     },
     "rust-overlay": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-herdr",
           "herdr",
           "nixpkgs"
@@ -3019,12 +3019,12 @@
     "sapling": {
       "inputs": {
         "bun2nix": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-warren",
           "bun2nix"
         ],
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-warren",
           "nixpkgs"
         ]
@@ -3406,7 +3406,7 @@
     "treefmt-nix": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-browser-cli",
           "mics-skills",
           "nixpkgs"
@@ -3429,7 +3429,7 @@
     "treefmt-nix_10": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-seeds",
           "bun2nix",
           "nixpkgs"
@@ -3452,7 +3452,7 @@
     "treefmt-nix_11": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-terrarium",
           "bun2nix",
           "nixpkgs"
@@ -3475,7 +3475,7 @@
     "treefmt-nix_12": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-trellis",
           "bun2nix",
           "nixpkgs"
@@ -3498,7 +3498,7 @@
     "treefmt-nix_13": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-warren",
           "bun2nix",
           "nixpkgs"
@@ -3521,7 +3521,7 @@
     "treefmt-nix_2": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-burrow",
           "bun2nix",
           "nixpkgs"
@@ -3544,7 +3544,7 @@
     "treefmt-nix_3": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-canopy",
           "bun2nix",
           "nixpkgs"
@@ -3567,7 +3567,7 @@
     "treefmt-nix_4": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-cass-memory-system",
           "bun2nix",
           "nixpkgs"
@@ -3590,7 +3590,7 @@
     "treefmt-nix_5": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-mulch",
           "bun2nix",
           "nixpkgs"
@@ -3613,7 +3613,7 @@
     "treefmt-nix_6": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-officeparser",
           "bun2nix",
           "nixpkgs"
@@ -3636,7 +3636,7 @@
     "treefmt-nix_7": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-pi-coding-agent",
           "bun2nix",
           "nixpkgs"
@@ -3659,7 +3659,7 @@
     "treefmt-nix_8": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-plot",
           "bun2nix",
           "nixpkgs"
@@ -3682,7 +3682,7 @@
     "treefmt-nix_9": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-sapling",
           "bun2nix",
           "nixpkgs"
@@ -3795,12 +3795,12 @@
     "uv2nix": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-crawl4ai",
           "nixpkgs"
         ],
         "pyproject-nix": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-crawl4ai",
           "pyproject-nix"
         ]
@@ -3822,12 +3822,12 @@
     "uv2nix_2": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-docling",
           "nixpkgs"
         ],
         "pyproject-nix": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-docling",
           "pyproject-nix"
         ]
@@ -3849,12 +3849,12 @@
     "uv2nix_3": {
       "inputs": {
         "nixpkgs": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-litellm",
           "nixpkgs"
         ],
         "pyproject-nix": [
-          "nixpkgs-meta",
+          "roger-navelsaker",
           "nixpkg-litellm",
           "pyproject-nix"
         ]
