@@ -161,7 +161,7 @@ Additional read-only holds: `nixpkgs/main` is one commit ahead (`c7bf6cb`, the m
 - [ ] `senshac-infra` — preflight hold: Git object missing; preserve existing worktrees
 - [ ] `senshac-media-runner` — preflight hold: dirty `.envrc`, active Devenv edits, no relevant Seed
 - [ ] `senshac-runner` — preflight hold: modified Devenv lock, preservation worktree, missing Git object
-- [ ] `senshac-web` — preflight, integrate, verify
+- [ ] `senshac-web` — preflight hold: 12 behind, extensive ignored site data, five prunable worktrees
 - [ ] `senshac-workspace` — preflight, integrate, verify
 - [ ] `nixpkg-warren` — preflight, integrate, verify
 - [x] `RogerNavelsaker` — preflight, integrate, verify
