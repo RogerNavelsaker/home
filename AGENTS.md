@@ -38,6 +38,9 @@ Pi started from Home Repo coordinates work across local repositories; it is not 
 - Keep worker scopes disjoint where possible. Give each worker the target repo, branch/worktree, desired outcome, constraints, and verification gate. Require it to preserve pre-existing work and report changed paths, tests, and commit/PR status.
 - Review worker results from the coordinator using read-only inspection. Check the diff and verification evidence against the request and the target repo's instructions; request corrections through the worker rather than editing its checkout.
 - If work cannot be safely delegated to a target-project worktree, stop and ask for direction rather than writing in the shared checkout.
+- When the result must return to this coordinating session, use Orca's supervised worker workflow rather than a one-way handoff. Resolve the Orca CLI and load its version-matched instructions with `ORCA skills get orchestration`; use `ORCA orchestration worker-start` with a self-contained spec and the appropriate worktree/repo. End the turn after starting independent workers—Orca wakes the coordinator with their report when they finish.
+- Use `ORCA worktree create --agent ... --prompt ...` for a one-way handoff when no result is expected back in this session. Do not confuse it with `worker-start` supervision.
+- Prefer this repository's `orchestration` skill for the full coordinator loop and `orca-cli` skill for worktree/CLI details. Outside Orca-managed sessions, resolve the CLI as `orca-ide` on Linux; never invoke bare `orca` there.
 
 ## Shared skills
 
