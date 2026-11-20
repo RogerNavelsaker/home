@@ -3,3 +3,8 @@
 .agents/skills/web-fetch/scripts/defuddle-page-to-markdown.js
 .devenv/
 .direnv/
+.llm-wiki/
+.pi/evidence/
+.pi/fff/
+.pi/tmp/
+.pi/archive/

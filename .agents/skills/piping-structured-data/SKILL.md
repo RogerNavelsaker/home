@@ -67,7 +67,7 @@ open data.json
 - Input side: grep / find / native search and targeted file reads.
 - Planning side: use `nu` to filter, group, sort, and reduce candidate rows.
 - Output side: apply edits one file at a time with exact-match replacements; see `editing-deterministically`.
-- Memory: record discoveries and transforms via Engram (`mem_save`).
+- Memory: retain only durable, reusable discoveries through `memory-routing`.
 
 ## Rules
 

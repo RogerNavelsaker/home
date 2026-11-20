@@ -26,8 +26,8 @@ Use native runtime equivalents when authoring skills:
 - Discovery & inspection: file search (`file search`, `rg`), targeted file reading (`read`), native shell commands.
 - Edits: native edit tools (e.g. `edit`, `write`).
 - Structured transforms: native shell pipelines or `nu` MCP / Nushell.
-- Agent dispatch / IPC: `herdr` (`herdr spawn`, `herdr send`, `herdr dump`, `herdr log`).
-- Durable state / knowledge: `engram` (`mem_save`, `mem_context`, `mem_session_summary`).
+- Agent dispatch / IPC: Orca (`orchestration` and `orca-cli` skills; use Orca's worker-start or one-way worktree handoff as appropriate).
+- Durable state / knowledge: use `memory-routing` to choose Mnemosyne, LCM, Blackhole, or LLM Wiki.
 
 ## Update Workflow
 
@@ -43,7 +43,7 @@ Use native runtime equivalents when authoring skills:
 10. Test logic by simulating one realistic request step by step; identify any line that forces guessing.
 11. Test edge cases by asking for 3-5 specific failure states and missing fallbacks.
 12. Search for stale tool names and copied upstream assumptions.
-13. Record changes or skill design decisions in Engram (`mem_save`).
+13. Use `memory-routing` to record only durable skill-design decisions.
 
 ## Validation Checklist
 

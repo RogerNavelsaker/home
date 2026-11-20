@@ -1,6 +1,6 @@
 ---
 name: web-fetch
-description: Fetches and crawls websites with Crawlberg or the web-fetch fallback, returning Markdown or filtered metadata. Use when Codex needs direct page extraction; bounded site crawls; link or metadata extraction; rendered pages; or URLs discovered with web-search.
+description: Fetches and crawls websites with Crawlberg or the web-fetch fallback, returning Markdown or filtered metadata. Use when Pi needs direct page extraction; bounded site crawls; link or metadata extraction; rendered pages; or URLs discovered with web-search.
 ---
 
 Use Docling for PDFs and office documents. For direct webpage retrieval and link-following crawls, prefer the `crawlberg` CLI and return compact JSON with extracted Markdown plus selected metadata. Use the existing `web-fetch` wrapper for rendered/browser workflows and its Crawl4AI → Flyscrape fallback; Bun handles extraction. The wrapper supports single pages, multi-URL fetches, small crawls, cleanup before extraction, and multiple output surfaces. Crawl4AI is reached through `https://crawl4ai.naco.casa` by default.

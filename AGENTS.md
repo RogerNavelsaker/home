@@ -4,7 +4,7 @@ This repository is the shared agent starting point at `/workspace/home`. It hold
 
 ## Guidance scope
 
-This file adds Home Repo guidance. The user-level `~/.pi/agent/AGENTS.md` and workspace-level `/workspace/AGENTS.md` remain applicable; do not duplicate their general instructions here.
+This file provides Home Repo guidance and supplements the workspace-level `/workspace/AGENTS.md`. Keep the Home Repo agent setup usable when launched from `/workspace/home/main` without depending on files under `~/.pi/agent/`.
 
 Keep repository-specific implementation guidance in the owning repository. Use the `repo-sets/` files to find repositories; they are pointers, not copies, submodules, or instructions to clone repositories.
 
@@ -22,7 +22,7 @@ If a refactor needs a clean `main` or `master` checkout while the current checko
 
 ## Shared environment
 
-`devenv.base.nix` is the common core-tool module for Home and compatible repo environments. Home-only packages remain in the Home project's own `devenv.nix` and are not inherited by repo modules. Enter Home with `devenv shell`; repo Devenv modules can import `/workspace/home/devenv.base.nix` while retaining repo-specific options. Do not assume two independent Devenv activations compose automatically.
+`devenv.base.nix` is the common core-tool module for Home and compatible repo environments. Home-only packages remain in the Home project's own `devenv.nix` and are not inherited by repo modules. Enter Home with `devenv shell`; repo Devenv modules can import `/workspace/home/devenv.base.nix` while retaining repo-specific options. The shared base exposes the host Orca CLI as `orca` to all compatible Devenv sessions. Do not assume two independent Devenv activations compose automatically.
 
 Home's `.envrc` uses `use devenv`. Automatic direnv activation also requires a host `direnv` binary and shell hook, plus approval of each `.envrc`; if those are unavailable, start with `devenv shell`. Preserve existing repo `.envrc` logic and never expose secret values. Keep `/workspace` source environment files untouched and keep committed flake inputs remote and locked.
 
@@ -41,6 +41,10 @@ Pi started from Home Repo coordinates work across local repositories; it is not 
 - When the result must return to this coordinating session, use Orca's supervised worker workflow rather than a one-way handoff. Resolve the Orca CLI and load its version-matched instructions with `ORCA skills get orchestration`; use `ORCA orchestration worker-start` with a self-contained spec and the appropriate worktree/repo. End the turn after starting independent workers—Orca wakes the coordinator with their report when they finish.
 - Use `ORCA worktree create --agent ... --prompt ...` for a one-way handoff when no result is expected back in this session. Do not confuse it with `worker-start` supervision.
 - Prefer this repository's `orchestration` skill for the full coordinator loop and `orca-cli` skill for worktree/CLI details. Outside Orca-managed sessions, resolve the CLI as `orca-ide` on Linux; never invoke bare `orca`.
+## Pi memory extensions
+
+The Home Repo project-scoped `.pi/settings.json` owns interactive and memory-oriented Pi packages: `pi-zentui`, `rpiv-todo`, `rpiv-ask-user-question`, `rpiv-btw`, `pi-compact-tools`, LLM Wiki, Mnemosyne, Pi Lossless/LCM, and Blackhole. Keep them out of user-global Pi packages so long-lived coordinator sessions started here have them while short-lived repo workers do not load them by default. Global Pi settings retain shared provider, editing, Nushell, file-reference, Volition, and web tools. Home memory model configs live in `.pi/mnemosyne.json`, `.pi/lcm.json`, and `.pi/pi-blackhole-config.json`; legacy global paths for all three packages symlink to the project files; Blackhole also reads the project-local override directly. Zentui settings live in `.pi/zentui.json` (with a compatibility symlink for its current global resolver); Compact Tools uses `.pi/compact-tools.json`. Home-only prompt templates live in `.pi/prompts/`, and Orca-specific UI extensions live in `.pi/extensions/`. This is tool-loading separation, not a security boundary for agents running as the same OS user.
+
 
 ## Shared skills
 

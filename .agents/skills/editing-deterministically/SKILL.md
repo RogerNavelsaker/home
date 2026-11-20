@@ -44,4 +44,4 @@ Use structured scripting or Nushell pipelines when the edit plan is larger than 
 2. Restrict edits to one ownership boundary at a time; coordinate agents to sequentially edit a shared file.
 3. Fail loud on ambiguity: if a pattern has extra matches, narrow it before editing.
 4. Validate behavior after edits; deterministic application does not prove correctness.
-5. Memory: record important non-obvious fixes or patterns with `mem_save`.
+5. Memory: record durable, non-duplicative fixes or patterns using `memory-routing`.

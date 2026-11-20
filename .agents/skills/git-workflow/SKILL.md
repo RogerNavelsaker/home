@@ -111,7 +111,7 @@ Copy and check off as you go:
 5. Prepare a descriptive conventional commit message from the verified diff.
 6. Commit only when the user requested a commit or local instructions authorize it.
 7. Summarize shipped behavior, tests run, and residual risk.
-8. Call `mem_session_summary` to close out the session memory.
+8. Use `memory-routing` for any durable learning; no special session-close step is required.
 
 ### Completion gates
 

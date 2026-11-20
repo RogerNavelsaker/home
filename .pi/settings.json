@@ -1,0 +1,20 @@
+{
+  "$schema": "https://pi.dev/schemas/settings.schema.json",
+  "packages": [
+    "git:github.com/RogerNavelsaker/pi-mnemosyne",
+    "git:github.com/RogerNavelsaker/pi-lossless",
+    "npm:pi-blackhole",
+    "npm:@zosmaai/pi-llm-wiki@0.12.5",
+    "npm:pi-zentui",
+    "npm:pi-compact-tools",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@juicesharp/rpiv-btw"
+  ],
+  "llm-wiki": {
+    "taskModel": {
+      "provider": "bifrost",
+      "id": "openrouter/baidu/ernie-5.5-flash-preview:free"
+    }
+  }
+}

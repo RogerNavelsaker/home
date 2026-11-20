@@ -39,14 +39,7 @@ Toolchain installation is covered by [managing-environments](../managing-environ
 
 ## Recording
 
-Save non-obvious dependency facts in Engram:
-```text
-mem_save(
-  type="discovery",
-  topic_key="deps/<project>",
-  content="What: Audited dependencies. Tool used, date, critical findings or clear."
-)
-```
+Use `memory-routing` to save only durable, non-duplicative dependency discoveries; routine audit results belong in the task report or PR.
 
 ## Escalation
 

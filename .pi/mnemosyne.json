@@ -1,0 +1,11 @@
+{
+  "autoRetain": true,
+  "autoRecall": true,
+  "includeToolOutputs": true,
+  "maxExchangeChars": 1800,
+  "importance": 0.7,
+  "retentionModel": {
+    "provider": "bifrost",
+    "id": "openrouter/baidu/ernie-5.5-flash-preview:free"
+  }
+}

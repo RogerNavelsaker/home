@@ -1,6 +1,6 @@
 ---
 name: web-search
-description: Searches the web from the terminal and returns compact, agent-readable results. Use when Codex needs web search results, source discovery, current public pages, or candidate URLs before fetching page content with web-fetch.
+description: Searches the web from the terminal and returns compact, agent-readable results. Use when Pi needs web search results, source discovery, current public pages, or candidate URLs before fetching page content with web-fetch.
 ---
 
 # Web Search

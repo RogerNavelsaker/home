@@ -28,7 +28,7 @@ Use this skill to keep behavior under test from the first line. The order is non
 - Treat a green test that flips between runs as a defect to investigate before continuing.
 - Keep production code and test code edits in separate cycles when possible.
 - Run the full local test suite before declaring a feature complete.
-- Save learned test quirks or test setup patterns to Engram (`mem_save`).
+- Use `memory-routing` to preserve only durable test quirks or setup patterns.
 
 ## Useful commands
 

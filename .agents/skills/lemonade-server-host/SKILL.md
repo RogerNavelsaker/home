@@ -1,6 +1,6 @@
 ---
 name: lemonade-server-host
-description: Operate, configure, smoke test, and stress test a remote Lemonade Server host from Codex. Use when working with Lemonade on ester-desktop/Windows, llama.cpp args, model load/unload, GGML_VK_DISABLE_COOPMAT env propagation, curl tests, Pi no-extension tests with `pi -ne -p`, or reusable server-host sidecar scripts.
+description: Operate, configure, smoke test, and stress test a remote Lemonade Server host from Pi. Use when working with Lemonade on ester-desktop/Windows, llama.cpp args, model load/unload, GGML_VK_DISABLE_COOPMAT env propagation, curl tests, Pi no-extension tests with `pi -ne -p`, or reusable server-host sidecar scripts.
 ---
 
 # Lemonade Server Host
