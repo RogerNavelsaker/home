@@ -1,29 +1,25 @@
 ---
 name: multi-agent
-description: Coordinates multi-agent and multi-machine work with clear ownership, verification, and shared memory. Use for role assignment, delegation, or remote Herdr coordination.
+description: Coordinates scoped work with Orca workers, including supervised tasks, worktree handoffs, ownership, and verification. Use when delegating work or coordinating agents across repositories.
 ---
 
-## Herdr authority
+## Orca workflow
 
-When the user names Herdr or asks to use it, run `herdr --skill` before any Herdr command and follow its current workflow. It is the source of truth for agent/pane control, machine selection, remote coordination, permissions, and CLI syntax. Keep those details out of this skill so installed Herdr changes stay authoritative.
+Use Orca for worker agents and Orca-managed worktrees. Before any Orca command, read the available `orchestration` and `orca-cli` skills and follow their version-matched instructions. Use `worker-start` when this session needs the worker result back; use `worktree create --agent ... --prompt ...` for a one-way handoff.
 
-For non-Herdr coordination, use the explicitly requested tool or process. Use `warren-dispatch` only when the user requests Warren Seeds/branches/PRs. Use `multiplexing-tasks` for background commands and workers; use `executing-plans` to execute an approved sequential plan.
+Run long-lived coordinator Pi sessions from `/workspace/home/main`. Run short-lived workers from `/workspace/<owner>/<repo>/<branch-or-worktree>` and follow that repository's `AGENTS.md` and branch policy. Use Orca as the agent orchestration system for this workflow.
+
+Use `warren-dispatch` only when the user explicitly requests Warren Seeds/branches/PRs. Use `multiplexing-tasks` for ordinary long-running commands and watchers, and `executing-plans` for approved sequential plans.
 
 ## Coordination rules
 
-- Give each worker a bounded task, exact file scope, acceptance criteria, and verification command.
-- Assign one writer per shared file. Run dependent edits sequentially; parallelize only independent work.
-- Keep the orchestrator responsible for integration, final diff review, and verification.
-- Ask workers to report status, files changed, checks run, results, and blockers.
-- Inspect actual worker output and repository state; a submitted task or success message alone does not prove completion.
-- Preserve user focus and existing workspace/session state; follow `herdr --skill` for Herdr-specific controls.
+- Give each worker a bounded task, exact repository and worktree, file ownership, acceptance criteria, and verification gate.
+- Assign one writer per shared file. Parallelize only independent work.
+- Preserve existing staged, unstaged, untracked, and ignored work in each checkout.
+- Keep the orchestrator responsible for integration, final diff review, and verification. Inspect actual worker output and repo state; a submitted task or success message alone is not evidence of completion.
+- Require reports of changed paths, commands run and results, commit/PR state, and blockers.
+- Use remote machines only when the user identifies or approves the target.
 
-## Multi-machine coordination
+## Memory
 
-Use a remote machine only when the user identifies or approves the target. For Herdr remote work, read `herdr --skill` and apply its `--machine` selection consistently to discovery and every subsequent command. Treat machine IDs, pane IDs, and agent names as server-scoped; discover them on the target machine. Confirm remote state after actions, and inspect before retrying when a connection fails because a mutation may already have completed.
-
-For repository work outside Warren, use `worktrunk` (`wt`) only when separate branch/worktree isolation is needed. Use project `devenv` commands for toolchains and `burrow` (`bw`) when OS-level sandboxing is appropriate.
-
-## Shared memory
-
-Search Engram before unfamiliar coordination work when relevant. Save important decisions and non-obvious discoveries with `mem_save`; close completed sessions with `mem_session_summary`.
+Use `memory-routing` to choose between Mnemosyne, LCM, Blackhole, and the LLM Wiki. Verify fast-changing operational state from live config rather than relying on memory.

@@ -30,7 +30,7 @@ Preferred read order (cheapest first):
 | What does this call? | Inspect imports and function body |
 | Blast radius of a change | `rg` for symbol across tests, callers, configs |
 | Routes / endpoints | `rg` for route decorators, HTTP verbs, or route tables |
-| Check memory for past decisions | Engram (`mem_search`, `mem_context`) |
+| Check memory for past decisions | `memory-routing` (Mnemosyne or LLM Wiki, when relevant) |
 
 ## Tool selection — docs
 
@@ -49,14 +49,14 @@ Preferred read order (cheapest first):
 2. Search for entry points, main exports, or route definitions via grep.
 3. Read the declarations/signatures of top-level interfaces.
 4. Read implementation details only for relevant sub-modules.
-5. Check Engram (`mem_search`) to see if past sessions documented this subsystem.
+5. Check the LLM Wiki or Mnemosyne for relevant durable context via `memory-routing`.
 
 ### Preparing a refactor
 
 1. Find all references to the symbol across source and tests (`rg`).
 2. Identify dependencies, callers, and test files affected.
 3. Check test suite status (`git status`, project test command).
-4. Persist the refactor plan or blast radius in a plan file or Engram observation (`mem_save`).
+4. Keep the refactor plan and blast radius in a repo plan file; store only generally reusable insights via `memory-routing`.
 
 ### Code review
 

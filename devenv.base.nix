@@ -25,6 +25,7 @@ in
     sd.exec = ''exec seeds "$@"'';
     ml.exec = ''exec mulch "$@"'';
     tr.exec = ''exec terrarium "$@"'';
+    orca.exec = ''exec /opt/stably-orca/resources/bin/orca-ide "$@"'';
   };
 
   env.REPOS_ROOT = lib.mkDefault "/workspace";

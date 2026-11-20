@@ -1,0 +1,56 @@
+{
+  "compaction": "auto",
+  "compactionEngine": "blackhole",
+  "memory": true,
+  "sessionFallback": false,
+  "model": {
+    "provider": "bifrost",
+    "id": "openrouter/google/gemma-4-26b-a4b-it:free",
+    "thinking": "low"
+  },
+  "observerModel": {
+    "provider": "bifrost",
+    "id": "openrouter/baidu/ernie-5.5-flash-preview:free",
+    "thinking": "low"
+  },
+  "reflectorModel": {
+    "provider": "bifrost",
+    "id": "openrouter/baidu/ernie-5.5-flash-preview:free",
+    "thinking": "low"
+  },
+  "dropperModel": {
+    "provider": "bifrost",
+    "id": "openrouter/baidu/ernie-5.5-flash-preview:free",
+    "thinking": "low"
+  },
+  "showWorkerNotifications": true,
+  "debug": false,
+  "compactionSummaryMode": "default",
+  "skipForProviders": [],
+  "tailBehavior": "minimal",
+  "contextPressureFallback": "off",
+  "showPreCompactionMessage": false,
+  "retainedToolOutputMaxTokens": 20000,
+  "recallResponseMaxChars": 48000,
+  "midRunCompaction": "off",
+  "observeAfterTokens": 15000,
+  "reflectAfterTokens": 25000,
+  "compactAfterPreset": "default",
+  "observationsPoolMaxTokens": 20000,
+  "reflectionsPoolMaxTokens": 8000,
+  "observeOnShutdown": false,
+  "fullFoldAlways": true,
+  "reflectionTimestamps": true,
+  "reflectionSupersedes": true,
+  "observationsPoolTargetTokens": 10000,
+  "reflectorInputMaxTokens": 80000,
+  "dropperInputMaxTokens": 80000,
+  "dropperPressureThreshold": 0.7,
+  "dropperPoolFullnessThreshold": 0.1,
+  "observerChunkMaxTokens": 40000,
+  "observerPreambleMaxTokens": 0,
+  "agentMaxTurns": 16,
+  "subagentMemory": "off",
+  "debugLog": false,
+  "statusBar": true
+}

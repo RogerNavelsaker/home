@@ -26,7 +26,7 @@ Gather evidence before writing the plan:
 - Search related symbols, configs, docs, and existing patterns across the codebase.
 - Read target files and signatures.
 - Trace call hierarchies and impact when shared APIs or data flow are involved.
-- Query prior decisions or gotchas in Engram via `mem_search` / `mem_context`.
+- Check the LLM Wiki or Mnemosyne via `memory-routing` for relevant durable decisions or gotchas.
 
 ## Handoff
 
@@ -40,10 +40,7 @@ Owned files:
 Verification commands:
 ```
 
-When handing off to a worker via `herdr`:
-```bash
-herdr send <role> '<prompt referencing plan file>'
-```
+When handing off to an Orca worker, follow `multi-agent` and the version-matched `orchestration` skill; include the plan path in the self-contained worker prompt.
 
 ## Required behaviors
 
@@ -56,7 +53,7 @@ herdr send <role> '<prompt referencing plan file>'
 
 Models trained on partial-file reads systematically miss context — they read what they think is enough and stop. Counter this by separating context-gathering from implementation:
 
-1. **Session A — gather and write the artifact.** Spend the session reading thoroughly, checking callers, dependencies, and blast radius. Save discoveries in Engram (`mem_save`). Output is a written plan file with explicit context, blast radius, and verification commands.
+1. **Session A — gather and write the artifact.** Spend the session reading thoroughly, checking callers, dependencies, and blast radius. Save only durable, reusable discoveries via `memory-routing`. Output is a written plan file with explicit context, blast radius, and verification commands.
 2. **Session B — implement against the artifact.** Fresh session loads the plan as primary context, edits files, runs verification. No re-discovery; if the plan turns out wrong, stop and revise the plan.
 
 The artifact is the handoff. A plan that survives a context wipe is a plan that survives a different agent picking up the work.

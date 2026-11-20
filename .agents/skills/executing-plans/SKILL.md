@@ -17,19 +17,8 @@ Copy and check off as you go:
 - [ ] Step 6: Run the nearest fast check before broad checks
 - [ ] Step 7: Diagnose failures with investigating-rigor and stay within the plan
 - [ ] Step 8: Run final verification commands
-- [ ] Step 9: Record discoveries/fixes with Engram (`mem_save`)
+- [ ] Step 9: Save durable, non-duplicative findings with the appropriate store in `memory-routing`; do not create end-of-session memory entries unless needed.
 - [ ] Step 10: Report completion status with changed files, checks run, and unresolved risks
-
-1. Read the plan and identify goal, non-goals, owned files, and verification commands.
-2. Confirm current repo state with `git status --short` when inside a git repo.
-3. Read target files with fresh context.
-4. Execute one plan step at a time.
-5. After each meaningful edit, re-read the diff or relevant line range.
-6. Run the nearest fast check before broad checks.
-7. If a step fails, diagnose with `investigating-rigor` and stay within the plan; escalate for any deviation.
-8. Run final verification commands.
-9. Report completion status with changed files, checks run, and unresolved risks (e.g. via `herdr report "..."`).
-10. Persist learnings/summary to Engram (`mem_save`, `mem_session_summary`).
 
 ## Required behaviors
 

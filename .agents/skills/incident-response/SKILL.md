@@ -99,7 +99,7 @@ Copy and check off as you go:
 1. Run [investigating-rigor](../investigating-rigor/SKILL.md) on the root cause (if hotfix was a workaround).
 2. Run [retrospective](../retrospective/SKILL.md) — capture what went well, what failed, what surprised.
 3. Update monitoring/alerting if the incident wasn't caught early enough.
-4. Save gotchas to Engram: `mem_save(type="discovery", topic_key="gotchas/...", content="...")`.
+4. Preserve any durable incident lesson through `memory-routing`; keep immediate incident details in the runbook or ticket.
 
 ## Escalation
 

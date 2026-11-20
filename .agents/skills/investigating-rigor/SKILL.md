@@ -26,7 +26,7 @@ Use this skill to establish root cause before changing code. A fix is complete w
    Re-run the original reproduction command. Then run the nearest regression tests or checks. A persistent failure routes back to Trace before the next code change.
 
 7. **Record**
-   Save non-obvious causes, gotchas, or decisions to Engram via `mem_save(type="bugfix", topic_key="...", content="...")`.
+   Use `memory-routing` to preserve durable, non-duplicative root causes or gotchas.
 
 ## Escalation Conditions
 
@@ -42,4 +42,4 @@ Ask for direction when:
 - Patch targets the confirmed cause.
 - Retry behavior includes an explicit race-tolerance rationale.
 - Original failure path passes after the fix.
-- Knowledge persisted to Engram (`mem_save`).
+- Durable knowledge routed through `memory-routing` when appropriate.

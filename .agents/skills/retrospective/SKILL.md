@@ -1,39 +1,28 @@
 ---
 name: retrospective
-description: Captures lessons after a sprint, complex debugging session, review cycle, or major feature impl. Use to update persistent memory (Engram), record gotchas, and improve future coordination.
+description: Captures durable lessons after a sprint, complex debugging session, review cycle, or major implementation. Use when work produced reusable knowledge or surfaced process improvements.
 ---
 
-Use retrospective when work is complete enough that the process itself produced reusable knowledge.
+Use retrospective when completed work reveals facts, decisions, or constraints that will help future sessions.
 
 ## Workflow
 
-1. Summarize the goal, final outcome, and changed files or systems.
-2. List what went well, what failed, and what surprised the agents.
-3. Identify reusable facts: architecture decisions, dependency constraints, test commands, flaky areas, deployment quirks, and user preferences.
-4. Save durable facts to Engram using `mem_save`:
-   - `type`: bugfix | decision | architecture | discovery | pattern | config | preference
-   - `topic_key`: stable hierarchical key (e.g. `architecture/auth`, `gotchas/build`)
-   - `content`: What, Why, Where, Learned.
-5. Close the session with `mem_session_summary`:
-   - Goal, Discoveries, Accomplished, Next Steps, Relevant Files.
-6. Update project docs only if the learning affects future contributors or users.
-7. If coordinating with worker agents or leads via `herdr`, report the completion summary.
+1. Summarize the goal, outcome, changed files, and verification performed.
+2. Identify what went well, what failed, and what surprised the team.
+3. Separate durable, reusable knowledge from one-off task details.
+4. Use `memory-routing` to choose a destination: Mnemosyne for concise preferences/constraints, LLM Wiki for sourced facts and reusable procedures, or Blackhole for session observations. Avoid duplicate or speculative entries.
+5. Update project documentation only when the learning affects future contributors or users.
+6. If coordinating with Orca workers, include the relevant findings in the completion report.
 
-## What To Record
+## Record only
 
-| Learning | Engram Call |
-|---|---|
-| Bug fix or resolution | `mem_save(type="bugfix", ...)` |
-| Architectural or tech decision | `mem_save(type="decision" or "architecture", ...)` |
-| Trap, gotcha, or failure mode | `mem_save(type="discovery", topic_key="gotchas/...", ...)` |
-| Reusable code pattern or convention | `mem_save(type="pattern", ...)` |
-| Tooling/environment configuration | `mem_save(type="config", ...)` |
-| User preference or constraint | `mem_save(type="preference", ...)` |
-| End-of-session summary | `mem_session_summary(...)` |
+- Root causes and non-obvious fixes that will recur.
+- Decisions, their rationale, and rejected alternatives.
+- Reproducible commands, environment constraints, and test quirks.
+- User preferences or constraints that should persist.
 
-## Required behaviors
+Exclude secrets, credentials, private user data, and large logs. Keep one-off details in the task report or session; do not create a mandatory end-of-session archive.
 
-- Ensure secrets, credentials, private user data, and large logs remain strictly excluded from storage.
-- Record only reusable facts; let one-off observations stay session-local.
-- Prefer exact commands and file paths over vague lessons.
-- When a skill fails or confuses, update the skill or file a clear follow-up task.
+## Improve this skill
+
+When a skill causes confusion or failure, make a focused correction or file a follow-up task. Prefer exact commands and file paths over vague lessons.

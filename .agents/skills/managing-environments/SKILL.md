@@ -52,12 +52,4 @@ Resolve package attributes against the project's Nixpkgs version; attribute name
 - `nix develop -c` runs one command. Wrap multi-step work in `bash -c '...'`.
 - Use commands documented by the installed devenv version; CLI syntax may evolve.
 
-Log non-obvious environment facts to Engram so future sessions can reuse them:
-
-```text
-mem_save(
-  type="config",
-  topic_key="env/<project>",
-  content="What: Dev environment setup for <project>. Notes: python 3.12 + uv; absolute dir $HOME/work/<project>."
-)
-```
+Use `memory-routing` to save durable, non-duplicative environment constraints or discoveries. Keep machine-specific paths and transient settings in the owning project or local configuration, not in persistent memory.

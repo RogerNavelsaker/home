@@ -1,0 +1,8 @@
+{
+  "summarizer": [
+    "bifrost/openrouter/baidu/ernie-5.5-flash-preview:free",
+    "bifrost/openrouter/google/gemma-4-26b-a4b-it:free"
+  ],
+  "swapAtRatio": 0.7,
+  "recutAtRatio": 0.85
+}

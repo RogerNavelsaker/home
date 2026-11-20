@@ -25,7 +25,7 @@ Use for the user's local Casa and Solutions Warren deployments. Protect provider
 ## Routing and spend safeguards
 
 - Project `.warren/config.yaml` provider/model defaults can override an agent's local frontmatter and were the cause of scheduled agents selecting OpenRouter despite being registered for Lemonade. Prefer the central instance choice: remove repo-level provider/model overrides, then verify run records, not only the agent catalog.
-- Automatic local agents should explicitly select `provider: lemonade-server` and the model in their agent frontmatter. In this setup, manual `pi` and `claude-code` use OpenRouter `openai/gpt-6-luna:floor:low`; don't change those user-controlled defaults when fixing automatic routes.
+- Automatic local agents should explicitly select `provider: lemonade-server` and the model in their agent frontmatter. Manual Pi sessions use the user-controlled Bifrost default; don't change that interactive default when fixing automatic routes.
 - A run's stored provider/model can differ from the current agent definition. Inspect actual run details (`warren show --output json <run-id>`) or the run row before declaring routing fixed.
 - Automatic provider-error retries can be triggered outside the scheduler tick. Preserve the failed run's provider/model and enforce the same time-window/capacity admission on retry; a local-provider failure must not retry through a cloud default.
 - Validate fail-closed behavior in a disposable canary with no cloud credential (or a deliberately unavailable local endpoint). Assert failure remains `lemonade-server` with the selected Qwen model and `$0` cost. A credit cap is a backstop, not proof of local routing.

@@ -16,7 +16,7 @@ Pass each item before claiming completion. Skipping a step requires an explicit 
 5. **Smoke run** — when the change has a runtime side (CLI, server, UI), exercise the golden path manually or via a script.
 6. **Non-goals respected** — check the diff for files outside scope; if any appear, justify them or revert.
 7. **Documentation alignment** — when the change touches public behavior, check that README, docstrings, or schemas are updated.
-8. **Engram session hygiene** — call `mem_session_summary` before declaring done.
+8. **Optional memory hygiene** — use `memory-routing` only for durable, non-duplicative learnings; no session-close memory step is required.
 
 ## Final status template
 
@@ -45,7 +45,6 @@ The "Verify (executable)" block must let a reviewer or downstream agent confirm 
 
 ## Use this skill before
 
-- Reporting done to the coordinator or user (e.g. via `herdr report "..."`).
+- Reporting done to the coordinator or user (e.g. via the Orca worker's completion report).
 - Requesting peer-review.
 - Running [git-workflow](../git-workflow/SKILL.md) for branch-finish checks.
-- Closing the session with `mem_session_summary`.
