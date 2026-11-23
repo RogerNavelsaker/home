@@ -22,9 +22,9 @@ If a refactor needs a clean `main` or `master` checkout while the current checko
 
 ## Shared environment
 
-`devenv.base.nix` is the common core-tool module for Home and compatible repo environments. Home-only packages remain in the Home project's own `devenv.nix` and are not inherited by repo modules. Enter Home with `devenv shell`; repo Devenv modules can import `/workspace/home/devenv.base.nix` while retaining repo-specific options. The shared base exposes the host Orca CLI as `orca` to all compatible Devenv sessions. Do not assume two independent Devenv activations compose automatically.
+`devenv.base.nix` is the common core-tool module for Home and compatible repo environments. Home-only packages remain in the Home project's own `devenv.nix` and are not inherited by repo modules. Enter Home with `devenv shell`; repo Devenv modules import `/workspace/home/main/devenv.base.nix` while retaining repo-specific options. The current shared base exposes the host Orca CLI as `orca` to compatible Devenv sessions. Do not assume two independent Devenv activations compose automatically.
 
-Home's `.envrc` uses `use devenv`. Automatic direnv activation also requires a host `direnv` binary and shell hook, plus approval of each `.envrc`; if those are unavailable, start with `devenv shell`. Preserve existing repo `.envrc` logic and never expose secret values. Keep `/workspace` source environment files untouched and keep committed flake inputs remote and locked.
+Home does not use an `.envrc` for automatic activation; start its environment explicitly with `cd /workspace/home/main && devenv shell`. Repository-local `.envrc` files may opt into automatic activation with `use devenv`; that requires a host `direnv` binary, shell hook, and approval of each `.envrc`. Preserve existing repo `.envrc` logic and never expose secret values. Keep `/workspace` source environment files untouched and keep committed flake inputs remote and locked.
 
 ## Shared skills
 
@@ -58,7 +58,7 @@ Commit only task-owned changes after verification. Do not push or create a remot
 ## Cross-repository standardization
 
 - For non-bare repositories, new default checkouts and worktrees use `/workspace/<owner>/<repo>/<branch>/`; branch worktrees are siblings of the default checkout. Do not create hidden `.git.*` or `.wt-*` worktree paths. If repository-specific `AGENTS.md` conflicts with this layout, stop and ask the user; do not create an alternate path without explicit approval.
-- Each child repository uses its own Devenv project importing `/workspace/home/devenv.base.nix`. Do not source `/workspace/.envrc`, `$HOME/.envrc`, or use `source_up`; preserve repository-local exports and hooks without exposing secrets.
+- Each child repository uses its own Devenv project importing `/workspace/home/main/devenv.base.nix`. Do not source `/workspace/.envrc`, `$HOME/.envrc`, or use `source_up`; preserve repository-local exports and hooks without exposing secrets.
 - Assign agents disjoint repository scopes. Audits are read-only and use one evidence schema: live GitHub default/ref SHA; origin, branch and HEAD; full status including ignored/untracked path names; worktree registrations; nearest `AGENTS.md` policy; environment-file presence; verdict and blockers. Missing evidence means “unverified,” never “safe.” The orchestrator directly verifies every proposed candidate before edits.
 - During standardization, do not prune/remove worktrees, delete local or remote branches, or fetch with pruning. A missing remote ref is not authorization to delete or recreate a local ref. Branch cleanup is a separate task requiring explicit user approval and verified PR, worktree, reflog, and commit-reachability evidence.
 - Default to one writer per repository and one owner for each shared file. Delegated edits must be narrowly scoped and independently verified by the orchestrator before commit. Never push unless the user explicitly authorizes it.
