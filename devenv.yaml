@@ -1,3 +1,5 @@
+imports:
+  - ./devenv/shared
 inputs:
   nixpkgs:
     # nixpkgs-multiverse tip pinned to Nixpkgs commit d5cc6833999746cffdfe0598f7bc801a57b887a9
