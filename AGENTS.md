@@ -22,9 +22,9 @@ If a refactor needs a clean `main` or `master` checkout while the current checko
 
 ## Shared environment
 
-`devenv.base.nix` is the common core-tool module for Home and compatible repo environments. Home-only packages remain in the Home project's own `devenv.nix` and are not inherited by repo modules. Enter Home with `devenv shell`; repo Devenv modules import `/workspace/home/main/devenv.base.nix` while retaining repo-specific options. The current shared base exposes the host Orca CLI as `orca` to compatible Devenv sessions. Do not assume two independent Devenv activations compose automatically.
+`/workspace/common/main/devenv.nix` is the canonical worker toolchain, including Pi and its shortforms. Home imports it through the local `./devenv/shared` profile in `/workspace/home/main/devenv.yaml`; `$HOME` imports it from `/home/rona/devenv.nix`. Existing child repositories reach it through `/workspace/home/main/devenv.base.nix` until their configs import Common directly. Home-only coordinator packages (Terrarium, Warren) live in `/workspace/home/main/devenv.agent.nix`, imported only by Home. Orca is a host install: `orca-ide` resolves from `~/.local/bin` (symlink to `/opt/stably-orca/resources/bin/orca-ide`); Devenv does not wrap it. `/workspace/common/main` is its own Git repository (`RogerNavelsaker/common`); commit Common changes there. Devenv 2.4.0 rejects cross-project YAML imports, so keep the local Home bridge and Nix imports.
 
-Home does not use an `.envrc` for automatic activation; start its environment explicitly with `cd /workspace/home/main && devenv shell`. Repository-local `.envrc` files may opt into automatic activation with `use devenv`; that requires a host `direnv` binary, shell hook, and approval of each `.envrc`. Preserve existing repo `.envrc` logic and never expose secret values. Keep `/workspace` source environment files untouched and keep committed flake inputs remote and locked.
+Home's `/workspace/home/main/.envrc` uses `use devenv` for automatic activation. Review and approve each trusted `.envrc` with `direnv allow <path>`. Preserve existing repo-local `.envrc` logic and keep each repository independent of ancestor activation. Preserve `/home/rona/.envrc`; keep `/workspace/.envrc` limited to workspace exports and per-worktree Pi profile.
 
 ## Shared skills
 
