@@ -1,6 +1,6 @@
 ---
 name: performance-profiling
-description: Measures runtime/memory performance, isolates hot paths, and verifies fixes against a baseline. Use for slow code, perf regressions, or sizing decisions — anything where "feels slow" must become a number before changing code.
+description: Measure runtime/memory, find hot paths, verify fixes against a baseline.
 ---
 
 Never optimize without a measurement. A profile beats intuition; a benchmark beats a profile when comparing two implementations.

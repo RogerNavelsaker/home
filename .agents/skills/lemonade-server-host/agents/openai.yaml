@@ -1,4 +1,0 @@
-interface:
-  display_name: "Lemonade Server Host"
-  short_description: "Operate and test a remote Lemonade server host."
-  default_prompt: "Use the Lemonade server host skill to inspect, configure, smoke test, or stress test the Lemonade server."

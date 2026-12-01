@@ -1,6 +1,6 @@
 ---
 name: managing-environments
-description: Reproducible project environments via devenv, Nix flakes, and project package managers. Use when a project has devenv.nix or flake.nix, when isolating package installs, or when a project-specific toolchain must be active.
+description: Use devenv, Nix flakes, and project package managers reproducibly.
 ---
 
 Use shell commands as the priority for reproducible environment management across devenv, Nix flakes, and local project package managers.

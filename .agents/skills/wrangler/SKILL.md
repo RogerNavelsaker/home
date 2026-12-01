@@ -1,6 +1,6 @@
 ---
 name: wrangler
-description: Deploys and manages Cloudflare Workers projects with Wrangler. Use when a project contains wrangler configuration or needs a Workers deployment.
+description: Deploy and manage Cloudflare Workers with Wrangler.
 ---
 
 Run Wrangler inside the project’s active environment. Read `wrangler.toml` or `wrangler.jsonc` before changing bindings or deployment settings.

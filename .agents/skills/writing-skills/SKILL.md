@@ -1,6 +1,6 @@
 ---
 name: writing-skills
-description: Guides creation and updates of local SKILL.md files. Use when adding, revising, validating, or coordinating skills in .agents/skills.
+description: Create and update local SKILL.md files.
 ---
 
 Use this skill when changing `.agents/skills/**/SKILL.md`. Skills are compact operational procedures, not copied upstream docs.

@@ -1,6 +1,6 @@
 ---
 name: incident-response
-description: Handles urgent production incidents — containment, rollback, hotfix branches, and cherry-picks. Use when a bug is live in production, a deployment broke, or the user asks for a hotfix, rollback, or emergency patch. Faster path than investigating-rigor; contains first, diagnoses after.
+description: Contain live production incidents: rollback, hotfix, cherry-pick.
 ---
 
 [investigating-rigor](../investigating-rigor/SKILL.md) finds root cause before fixing. This skill assumes the fire is already burning — contain first, diagnose later.

@@ -1,6 +1,6 @@
 ---
 name: dependency-hygiene
-description: Audits dependencies for outdated packages, CVEs, lockfile drift, and unused deps. Use before merges, before releases, or for dep audits. Run inside the active devenv/Nix environment.
+description: Audit dependencies for outdated packages, CVEs, lockfile drift, unused deps.
 ---
 
 Toolchain installation is covered by [managing-environments](../managing-environments/SKILL.md). This skill covers package-level hygiene — auditing what's *in* the project, not what's on the host.

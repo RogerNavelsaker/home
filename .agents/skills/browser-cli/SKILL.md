@@ -1,6 +1,6 @@
 ---
 name: browser-cli
-description: Controls Firefox from the command line for web automation, scraping, and testing. Use when Pi needs browser interaction, screenshots, or screenshot-based visual QA.
+description: Drive Firefox from the CLI for automation, scraping, screenshots, visual QA.
 ---
 
 # Usage
