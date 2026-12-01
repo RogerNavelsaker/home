@@ -1,6 +1,6 @@
 ---
 name: writing-docs
-description: Authors and updates docs — READMEs, ADRs, docstrings, CHANGELOGs, runbooks, references. Use when a code change alters public behavior, a feature needs a quickstart, or a decision needs a record.
+description: Author READMEs, ADRs, docstrings, changelogs, runbooks.
 ---
 
 Doc changes are part of the change, not a follow-up. Write docs against the actual code/behavior, not against intent.

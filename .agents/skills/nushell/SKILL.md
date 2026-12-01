@@ -1,6 +1,6 @@
 ---
 name: nushell
-description: Expert Nushell (nu) usage via the shell tool. Covers syntax, pipelines, external commands, environment modes, output formats, and common idioms. Use when writing shell tool commands, building pipelines, or troubleshooting Nushell-specific issues.
+description: Write Nushell syntax, pipelines, and external-command idioms.
 ---
 
 The shell tool runs Nushell — a modern shell with structured data, typed pipelines, and first-class JSON/tables. This skill covers everything needed to write correct, idiomatic Nushell commands.

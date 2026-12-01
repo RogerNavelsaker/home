@@ -1,6 +1,6 @@
 ---
 name: multi-agent
-description: Coordinates scoped work with Orca workers, including supervised tasks, worktree handoffs, ownership, and verification. Use when delegating work or coordinating agents across repositories.
+description: Coordinate multi-agent and multi-machine work: roles, delegation, verification.
 ---
 
 ## Orca workflow

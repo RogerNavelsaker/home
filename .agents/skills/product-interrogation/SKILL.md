@@ -1,6 +1,6 @@
 ---
 name: product-interrogation
-description: Refines feature requests before planning or implementation. Use when asked to build a new feature, define scope, evaluate product tradeoffs, or turn a rough idea into the smallest high-value version.
+description: Refine feature requests into the smallest high-value scope before planning.
 ---
 
 ## Workflow

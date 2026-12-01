@@ -1,6 +1,6 @@
 ---
 name: piping-structured-data
-description: Composes nu MCP and Nushell pipelines as glue between tools — filters output, builds reviewable edit plans, processes tables. Use for batch transforms across many files, multi-tool composition, or deterministic multi-file edits.
+description: Compose nu pipelines for batch transforms and multi-file edit plans.
 ---
 
 Use Nushell as the priority for transforming and filtering structured data between tools. Prefer this skill when a task involves rows, files, matches, package lists, JSON, CSV, or command output that would otherwise flood the LLM context.

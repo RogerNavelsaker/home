@@ -1,6 +1,6 @@
 ---
 name: user-survey
-description: Iterative user clarification one question at a time, with concrete choices, reasons, and a recommendation when the agent has a bias. Use when batching all questions up front would be ambiguous or overwhelming.
+description: Ask clarifying questions one at a time with choices and a recommendation.
 ---
 
 Use when the cost of a wrong assumption is higher than the cost of one extra round-trip. Default mode is direct execution (see AGENTS.md); this skill is the deliberate exception.
