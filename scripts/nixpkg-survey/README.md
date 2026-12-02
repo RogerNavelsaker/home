@@ -8,8 +8,11 @@ Read-only survey of the `RogerNavelsaker/nixpkg-*` fleet and local checkouts. Wr
 - Runtime: about 2.5 min for 62 active repos (about 3 gh calls each, measured 2026-12-02).
 
 ## refresh-check.sh
-- Purpose: per active repo, report latest Sync Upstream result, age of locked `nixpkgs` and `bun2nix` inputs, main CI, and last flake.lock refresh commit (gh api GET only).
+- Purpose: per active repo, report latest Sync Upstream result, age of the root flake's `nixpkgs` and `bun2nix` inputs, main CI, and last flake.lock refresh commit (gh api GET only).
+- Input resolution: each input is looked up as `.nodes[.root].inputs[<name>]` and followed to its lock node (string, or follows-array walked from root) via `resolve-input.jq`. Lock node names are not input names: a lock can name the root's `nixpkgs` `nixpkgs_2` while node `nixpkgs` is a nested input of another flake.
+- Columns: `repo|sync|nixpkgs_age_h|bun2nix_age_h|main_ci|last_refresh_commit|nixpkgs_node|bun2nix_node`. The last two columns are the resolved lock node names for audit; `-` in an age or node column means the root has no such input (or the node has no `locked.lastModified`).
 - Output: pipe-delimited table on stdout, e.g. `refresh-check.sh > "$SURVEY_DIR/refresh.txt"`; needs `repos.tsv` from `run.sh` first.
+- Unit check (offline, no gh): `test-resolve-input.sh` runs `resolve-input.jq` against an inline fixture (root `nixpkgs_2`, decoy `nixpkgs` node, follows-array, missing input).
 - Runtime: about 3 min for 62 active repos (about 4 gh calls each, measured 2026-12-02).
 
 ## local-state.sh
