@@ -1,6 +1,6 @@
 ---
 name: web-fetch
-description: Fetches and crawls websites with Crawlberg or the web-fetch fallback, returning Markdown or filtered metadata. Use when Pi needs direct page extraction; bounded site crawls; link or metadata extraction; rendered pages; or URLs discovered with web-search.
+description: Web access: search, fetch/crawl pages to Markdown (Crawlberg), and download public files or media.
 ---
 
 Use Docling for PDFs and office documents. For direct webpage retrieval and link-following crawls, prefer the `crawlberg` CLI and return compact JSON with extracted Markdown plus selected metadata. Use the existing `web-fetch` wrapper for rendered/browser workflows and its Crawl4AI → Flyscrape fallback; Bun handles extraction. The wrapper supports single pages, multi-URL fetches, small crawls, cleanup before extraction, and multiple output surfaces. Crawl4AI is reached through `https://crawl4ai.naco.casa` by default.
@@ -139,3 +139,95 @@ nu .agents/skills/web-fetch/scripts/bin/fetch.nu "https://example.com/docs/" --d
 Use polite crawl settings: limit `--depth`, keep `--allowed-domain` narrow, and add Flyscrape rate/concurrency flags manually for large sites until the wrapper exposes them. Use cookies or browser mode only when the user has access rights and the task needs authenticated content. Route document conversion to `docling`; for direct file or media downloads, use `web-download`; always report the source URL and saved path.
 
 The wrapper supports `--timeout N` per attempt and `--retries N` additional attempts. It fails loudly when retrieval produces no output.
+## Folded skill: web-search
+
+
+### Web Search
+
+Use `ddgr` for lightweight web search from the shell. Prefer JSON output so results can be filtered before any page is fetched.
+
+## Preferred Wrapper
+
+Use the Nu wrapper for repeatable search output:
+
+```bash
+nu /workspace/home/main/.agents/skills/web-fetch/scripts/search.nu "search terms"
+```
+
+The wrapper emits TOON by default for compact agent-readable results. Use `--format json` when another tool expects JSON, and `--output results.toon` to save the search results.
+
+## Quick Search
+
+Run searches in the shell:
+
+```bash
+ddgr --json --np -n 8 --colorize=never "search terms"
+```
+
+Use focused queries. Always preserve the returned `url` values as citations in the final answer.
+
+```bash
+ddgr --json --np -n 10 --site docs.example.com "configuration cache"
+ddgr --json --np -n 5 --time m "project release notes"
+ddgr --json --np -n 8 --reg us-en "company pricing"
+```
+
+## Workflow
+
+1. Start with `ddgr --json --np -n 8 --colorize=never "<query>"`.
+2. Inspect titles, URLs, and snippets; keep only sources that match the task.
+3. Refine with `--site`, `--time d|w|m|y`, or additional query terms when results are broad.
+4. Use `crawlberg scrape URL` for direct page extraction or `crawlberg crawl URL` for a bounded link-following crawl; filter JSON to Markdown plus required metadata. Use `web-fetch` for rendered/browser workflows or its Crawl4AI/Flyscrape fallback.
+5. Cite or record the final source URLs in the response or notes. For direct files, route to `web-download` instead.
+
+## Flags
+
+- `--json`: return machine-readable results.
+- `--np`: run once and exit without interactive prompt.
+- `-n N`: fetch up to 25 results.
+- `--site DOMAIN`: restrict results to one site.
+- `--time d|w|m|y`: restrict by recent day, week, month, or year.
+- `--reg REGION`: set a DuckDuckGo region such as `us-en`.
+- `--colorize=never`: keep output parseable.
+- Wrapper `--timeout N`: fail after N seconds instead of hanging.
+
+## Boundaries
+
+Use official or primary sources for technical, legal, medical, financial, or API behavior when available. For pages that require JavaScript rendering, login, cookies, or interaction, use `browser-cli` or `web-fetch` with browser/cookie options.
+
+## Folded skill: web-download
+
+
+Use `curl` first for direct files and `yt-dlp` for supported media pages. Use `aria2c` for large or resumable downloads. After downloading a PDF or office document, route extraction to `docling`. Crawl4AI is a webpage crawler and is not a replacement for binary downloading. Save downloads explicitly and verify the resulting file.
+
+## Direct files
+
+```bash
+curl --fail --location --retry 2 --connect-timeout 10 --max-time 120 \
+  --output ~/Downloads/file.pdf \
+  "https://example.com/file.pdf"
+file ~/Downloads/file.pdf
+```
+
+Use `--remote-header-name` only when the server-controlled filename is trusted. Prefer an explicit output path for reproducibility.
+
+## Media pages
+
+When installed, use `yt-dlp` for video/audio pages:
+
+```bash
+yt-dlp --no-playlist --output '~/Downloads/%(title)s.%(ext)s' \
+  "https://example.com/video"
+```
+
+Check availability first with `command -v yt-dlp`; install it in the active project environment when it is missing. Use `web-fetch` when the requested result is page text, metadata, or links.
+
+## Validation
+
+- Confirm the command exits successfully.
+- Confirm the file exists and is non-empty.
+- Run `file` and inspect the reported type.
+- Preserve the final local path in the response.
+- Cite the source URL.
+
+Respect access rights, robots policies, licensing, and site terms. Use browser tooling for authenticated or interaction-dependent downloads.

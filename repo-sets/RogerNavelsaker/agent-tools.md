@@ -33,8 +33,8 @@ GitHub inventory and visibility checked 2026-11-17. Local checkout paths below a
   - Checkout: `/workspace/RogerNavelsaker/pi-wigolo/main` — branch `main`.
 - [pull-requests](https://github.com/RogerNavelsaker/pull-requests) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/pull-requests` — branch `main`.
-- [second-brain](https://github.com/RogerNavelsaker/second-brain) — private; default branch: `trunk`.
-  - Checkout: `/workspace/RogerNavelsaker/second-brain` — branch `trunk`.
+- [second-brain](https://github.com/RogerNavelsaker/second-brain) — private; default branch: `main`.
+  - Checkout: `/workspace/RogerNavelsaker/second-brain` — branch `main`.
 - [toolflow-mcp](https://github.com/RogerNavelsaker/toolflow-mcp) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/toolflow-mcp` — branch `main`.
 - [trellis](https://github.com/RogerNavelsaker/trellis) — public; default branch: `main`; archived on GitHub.

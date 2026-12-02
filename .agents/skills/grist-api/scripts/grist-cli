@@ -1,2 +1,0 @@
-#!/usr/bin/env bash
-bun "$(dirname "$0")/grist-cli.ts" "$@"
