@@ -1,6 +1,6 @@
 ---
 name: memory-routing
-description: Route information to LCM, Blackhole, Mnemosyne, or the LLM Wiki without duplicating memory or flooding prompt context.
+description: Route info to LCM, Blackhole, Mnemosyne, or LLM Wiki.
 ---
 
 # Memory routing

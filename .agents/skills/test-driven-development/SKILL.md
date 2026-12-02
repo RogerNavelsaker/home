@@ -1,6 +1,6 @@
 ---
 name: test-driven-development
-description: Drives implementation with the red-green-refactor cycle — failing test first, smallest passing code next, then cleanup. Use when adding new behavior, fixing a regression, or working in a codebase where tests are the contract.
+description: Red-green-refactor: failing test first, smallest fix, cleanup.
 ---
 
 Use this skill to keep behavior under test from the first line. The order is non-negotiable: a failing test exists before the code that makes it pass.

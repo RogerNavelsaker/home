@@ -1,6 +1,6 @@
 ---
 name: investigating-rigor
-description: Enforces empirical debugging before fixes. Use for complex bugs, failing tests, regressions, flaky behavior, production incidents, or any situation that needs root-cause evidence before code changes.
+description: Get root-cause evidence before fixing bugs, failures, regressions.
 ---
 
 Use this skill to establish root cause before changing code. A fix is complete when the failure is reproduced, the cause is traced, and verification proves the same failure path is resolved.

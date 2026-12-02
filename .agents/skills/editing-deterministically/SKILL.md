@@ -1,6 +1,6 @@
 ---
 name: editing-deterministically
-description: Surgical, verification-first code edits via targeted reads/searches plus exact-match editing. Use for multi-line or multi-location edits where stale context could cause lost updates.
+description: Exact-match, verification-first multi-location code edits.
 ---
 
 Use deterministic edit discipline when correctness matters more than speed. External hash-editing CLIs are not assumed to exist; fulfill this skill with focused file reads/searches, exact-match edits, and validation.

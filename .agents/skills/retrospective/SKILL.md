@@ -1,6 +1,6 @@
 ---
 name: retrospective
-description: Captures durable lessons after a sprint, complex debugging session, review cycle, or major implementation. Use when work produced reusable knowledge or surfaced process improvements.
+description: Capture lessons after a sprint, debugging session, or review cycle.
 ---
 
 Use retrospective when completed work reveals facts, decisions, or constraints that will help future sessions.

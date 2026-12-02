@@ -1,6 +1,6 @@
 ---
 name: cloudflare-cli
-description: Manages Cloudflare resources with Wrangler and the Cloudflare CLI. Use when deploying or inspecting Workers, DNS, zones, R2, KV, D1, Queues, tunnels, or related Cloudflare resources.
+description: Manage Cloudflare resources (Workers, DNS, R2, KV, D1, tunnels) with Wrangler.
 ---
 
 Use the smallest tool that matches the task:

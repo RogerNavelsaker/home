@@ -1,6 +1,6 @@
 ---
 name: multiplexing-tasks
-description: Runs long-lived local commands with observable output and cleanup. Use for slow builds, test suites, watchers, or dev servers another task depends on.
+description: Run long commands and background workers with observable output.
 ---
 
 ## Choose a runner

@@ -1,6 +1,6 @@
 ---
 name: exploring
-description: Navigates code and docs via structural indexing, file search, symbol lookup, and targeted reads. Use for symbol lookup, refactor planning, impact analysis, doc Q&A, or finding sections that need updating. For authoring or editing, use writing-docs or editing-deterministically.
+description: Navigate code and docs via symbol lookup, search, targeted reads.
 ---
 
 # Exploring (code + docs)

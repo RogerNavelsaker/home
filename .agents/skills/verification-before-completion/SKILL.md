@@ -1,6 +1,6 @@
 ---
 name: verification-before-completion
-description: Gates completion behind concrete evidence including diff review, test run, lint/type checks, smoke checks, and explicit comparison to the original requirements. Use before declaring a task complete, posting final status, or requesting peer review.
+description: Gate completion on diff review, tests, lint/type checks, requirements check.
 ---
 
 Use this skill to turn completion into an evidence-backed status. The final answer should cite verification, skipped checks, and residual risk.
