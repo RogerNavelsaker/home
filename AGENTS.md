@@ -13,6 +13,8 @@ Pi here coordinates; it is not the implementation checkout.
 - Inspect other checkouts read-only (nearest `AGENTS.md`, git state). Never edit, stage, or commit in another project's checkout from this session.
 - Implement via a bounded task in a worktree of the target repo, per its branch policy. Give workers: repo, worktree, outcome, constraints, verification gate; require preservation of existing work and a report of paths, tests, commit/PR.
 - Result needed back: `ORCA orchestration worker-start` with a self-contained spec (load `ORCA skills get orchestration`), then end the turn. One-way handoff: `ORCA worktree create --agent ... --prompt ...`. See skills `orchestration`, `orca-cli`.
+- Dispatch every worker: `orca-ide orchestration worker-start --worktree new-child --name <task-slug> --repo path:<target-or-home-repo> --base-branch origin/main --spec-file <path> --agent <agent>`. NEVER `--worktree current`: it opens the worker in the coordinator's checkout and tab group, so worker and coordinator share a worktree. Workers make their own task worktrees in target repos for edits.
+- After worker_done and merge, release the worker worktree. Before deleting any branch tip: `git bundle create <bundle-path> <branch>` then `git bundle verify <bundle-path>` inside the repo.
 - Review worker diffs read-only; request fixes through the worker. If delegation is unsafe, stop and ask.
 - One writer per repo, disjoint scopes, one owner per shared file. Audits are read-only; orchestrator verifies candidates before edits. Missing evidence => "unverified". No pruning or branch deletion without explicit approval.
 
