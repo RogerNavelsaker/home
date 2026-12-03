@@ -8,20 +8,21 @@ Shared agent starting point at `/workspace/home`: guidance, reusable skills (`.a
 
 ## Coordinator model
 
-Pi here coordinates; it is not the implementation checkout.
+The coordinator agent here coordinates; it is not the implementation checkout.
 
 - Inspect other checkouts read-only (nearest `AGENTS.md`, git state). Never edit, stage, or commit in another project's checkout from this session.
 - Implement via a bounded task in a worktree of the target repo, per its branch policy. Give workers: repo, worktree, outcome, constraints, verification gate; require preservation of existing work and a report of paths, tests, commit/PR.
+- Worker deliverables: a pushed branch and PR by default, unless explicitly overridden. Local, unpushed, or uncommitted work is not an acceptable end state.
 - Result needed back: `ORCA orchestration worker-start` with a self-contained spec (load `ORCA skills get orchestration`), then end the turn. One-way handoff: `ORCA worktree create --agent ... --prompt ...`. See skills `orchestration`, `orca-cli`.
 - Worker lifecycle, one worktree per worker: (1) `orca-ide worktree create --name <slug> --repo path:<repo> --base-branch origin/main`; (2) `orca-ide orchestration worker-start --worktree name:<slug> --spec-file <path> --agent <agent>` (existing worktree only; NEVER `--worktree current`, which shares the coordinator's checkout; NEVER `new-child`/`new-top-level`, which keep workers open); (3) optional metadata: `orca-ide worktree set --worktree name:<slug> --pr <n>` once the PR exists, and `--workspace-status completed` after merge (not needed for pruning, kept for the board). Workers make their own edits only in their assigned worktree.
 - Cleanup (measured 2026-12-03): Orca auto-releases the worker ~2 min after worker_done, and prunes the worktree and local branch once the branch is merged into the default branch and no terminal remains open in the worktree (an idle shell terminal blocks it; close with `orca-ide terminal close --terminal <handle>`). Hourly sweep at ~:50. Merge method does not matter (squash works). Orca deletes the branch without a bundle, so rely on it only after the PR is merged. If nothing was pruned: `git bundle create <bundle-path> <branch>` then `git bundle verify <bundle-path>` inside the repo, then `orca-ide worktree rm` only with explicit approval.
 - Review worker diffs read-only; request fixes through the worker. If delegation is unsafe, stop and ask.
 - One writer per repo, disjoint scopes, one owner per shared file. Audits are read-only; orchestrator verifies candidates before edits. Missing evidence => "unverified". No pruning or branch deletion without explicit approval.
 
-## Pi extensions
+## Pi extensions (when using Pi)
 
 Project `.pi/settings.json` owns interactive/memory packages (zentui, rpiv-*, compact-tools, LLM Wiki, Mnemosyne, Lossless/LCM, Blackhole); configs in `.pi/*.json`, prompts in `.pi/prompts/`, UI extensions in `.pi/extensions/`. Global Pi settings keep shared provider/editing/Nushell/web tools.
 
 ## Working safely
 
-Read the target repo's `AGENTS.md` and git status (staged, untracked) before editing. Commit only task-owned changes after verification. Push or create remotes only when explicitly requested. Keep secrets and local-only state out of this repo.
+Read the target repo's `AGENTS.md` and git status (staged, untracked) before editing. Commit only task-owned changes after verification. Push or create remotes only when explicitly requested (except worker PR deliverables, which push their branch and open a PR by default unless overridden). Keep secrets and local-only state out of this repo.
