@@ -58,7 +58,10 @@ cleanup_wt() {
 trap 'rm -f "$body"' EXIT
 
 cd "$wt"
-devenv update
+if ! devenv update; then
+  printf 'devenv update failed; worktree kept at %s\n' "$wt" >&2
+  exit 1
+fi
 
 if git diff --quiet -- devenv.lock; then
   printf 'already current\n'
@@ -77,7 +80,7 @@ fi
 old=$(mktemp)
 trap 'rm -f "$body" "$old"' EXIT
 git show HEAD:devenv.lock >"$old"
-jq -r -n --slurpfile o "$old" --slurpfile n devenv.lock '
+if ! jq -r -n --slurpfile o "$old" --slurpfile n devenv.lock '
   def locks(f): f.nodes | to_entries
     | map(select(.value.locked.rev != null))
     | map({key: .key, value: .value.locked}) | from_entries;
@@ -85,7 +88,10 @@ jq -r -n --slurpfile o "$old" --slurpfile n devenv.lock '
   | $b | to_entries[]
   | select(($a[.key].rev // "") != .value.rev)
   | "- \(.value.owner // .value.type // .key)/\(.value.repo // .key): \(($a[.key].rev // "none")[0:7]) to \(.value.rev[0:7])"
-' >"$body"
+' >"$body"; then
+  printf 'jq body step failed; worktree kept at %s\n' "$wt" >&2
+  exit 1
+fi
 
 if [ "$dry_run" -eq 1 ]; then
   cat "$body"
@@ -95,7 +101,6 @@ if [ "$dry_run" -eq 1 ]; then
   exit 0
 fi
 
-printf '\n🤖 Generated with [Claude Code](https://claude.com/claude-code)\n' >>"$body"
 git add devenv.lock
 git commit -m "chore(devenv): update inputs"
 if ! git push -u origin "$branch:$branch"; then
