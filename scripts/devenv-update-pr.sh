@@ -40,7 +40,7 @@ else
 fi
 git -C "$top" ls-files --error-unmatch devenv.lock >/dev/null 2>&1 || die "devenv.lock not tracked in $top"
 
-git -C "$top" fetch origin
+git -C "$top" fetch -q origin
 default=$(git -C "$top" symbolic-ref refs/remotes/origin/HEAD)
 default=${default#refs/remotes/origin/}
 
@@ -48,19 +48,33 @@ stamp=$(date -u +%Y%m%d-%H%M%S)
 branch="RogerNavelsaker/devenv-update-$stamp"
 wt="$(dirname "$top")/devenv-update-$stamp"
 
-git -C "$top" worktree add -b "$branch" "$wt" "origin/$default"
+git -C "$top" worktree add -q -b "$branch" "$wt" "origin/$default"
 
 body=$(mktemp)
+log=$(mktemp)
+old=""
 cleanup_wt() {
   git -C "$top" worktree remove --force "$wt"
-  git -C "$top" branch -D "$branch"
+  git -C "$top" branch -q -D "$branch"
 }
-trap 'rm -f "$body"' EXIT
+on_exit() {
+  status=$?
+  rm -f "$body" "$old"
+  [ "$status" -eq 0 ] && rm -f "$log"
+  return 0
+}
+trap on_exit EXIT
+
+fail_with_log() {
+  printf '%s; worktree kept at %s\n' "$1" "$wt" >&2
+  printf 'log kept at %s (last 30 lines):\n' "$log" >&2
+  tail -n 30 "$log" >&2
+  exit 1
+}
 
 cd "$wt"
-if ! devenv update; then
-  printf 'devenv update failed; worktree kept at %s\n' "$wt" >&2
-  exit 1
+if ! devenv update >"$log" 2>&1; then
+  fail_with_log "devenv update failed"
 fi
 
 if git diff --quiet -- devenv.lock; then
@@ -71,14 +85,12 @@ if git diff --quiet -- devenv.lock; then
 fi
 
 if [ -e devenv.nix ] || [ -e devenv.yaml ]; then
-  if ! flock "$HOME/.cache/nix-build.lock" devenv info >/dev/null; then
-    printf 'eval check failed; worktree kept at %s\n' "$wt" >&2
-    exit 1
+  if ! flock "$HOME/.cache/nix-build.lock" devenv info >>"$log" 2>&1; then
+    fail_with_log "eval check failed"
   fi
 fi
 
 old=$(mktemp)
-trap 'rm -f "$body" "$old"' EXIT
 git show HEAD:devenv.lock >"$old"
 if ! jq -r -n --slurpfile o "$old" --slurpfile n devenv.lock '
   def locks(f): f.nodes | to_entries
@@ -103,7 +115,7 @@ fi
 
 git add devenv.lock
 git commit -m "chore(devenv): update inputs"
-if ! git push -u origin "$branch:$branch"; then
+if ! git push -q -u origin "$branch:$branch"; then
   printf 'push failed; worktree kept at %s\n' "$wt" >&2
   exit 1
 fi
