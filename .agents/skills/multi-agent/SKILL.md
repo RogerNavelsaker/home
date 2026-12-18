@@ -1,6 +1,6 @@
 ---
 name: multi-agent
-description: Coordinate multi-agent and multi-machine work: roles, delegation, verification.
+description: "Coordinate multi-agent and multi-machine work: roles, delegation, verification."
 ---
 
 ## Orca workflow
