@@ -3,6 +3,10 @@ include = ["/workspace/common/main"]
 packages = [
   "rn:terrarium",
   "rn:warren",
+  "browsh",
+  "age",
+  "gnupg",
+  "sops",
 ]
 
 [env]
