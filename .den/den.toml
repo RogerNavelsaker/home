@@ -1,0 +1,10 @@
+include = ["/workspace/common/main"]
+
+packages = [
+  "rn:terrarium",
+  "rn:warren",
+]
+
+[env]
+
+[scripts]
