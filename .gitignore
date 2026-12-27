@@ -3,6 +3,10 @@
 .agents/skills/web-fetch/scripts/defuddle-page-to-markdown.js
 .devenv/
 .direnv/
+.den/.cache
+.den/.gc-root
+.den/build.lock
+.den/build.log
 .llm-wiki/
 .pi/evidence/
 .pi/fff/

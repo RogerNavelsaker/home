@@ -22,8 +22,8 @@ The coordinator agent here coordinates; it is not the implementation checkout.
 - Implement via a bounded task in a worktree of the target repo, per its branch policy. Give workers: repo, worktree, outcome, constraints, verification gate; require preservation of existing work and a report of paths, tests, commit/PR.
 - Worker deliverables: a pushed branch and PR by default, unless explicitly overridden. Local, unpushed, or uncommitted work is not an acceptable end state.
 - Result needed back: `ORCA orchestration worker-start` with a self-contained spec (load `ORCA skills get orchestration`), then end the turn. One-way handoff: `ORCA worktree create --agent ... --prompt ...`. See skills `orchestration`, `orca-cli`.
-- Worker lifecycle, one worktree per worker: (1) `orca-ide worktree create --name <slug> --repo path:<repo> --base-branch origin/main`; (2) close the worktree's first shell: `orca-ide terminal list --worktree name:<slug>`, then `orca-ide terminal close --terminal <handle>` (worker release does not close it); (3) `orca-ide orchestration worker-start --worktree name:<slug> --spec-file <path> --agent <agent>`; (4) optional board metadata: `orca-ide worktree set --worktree name:<slug> --pr <n>`, then `--workspace-status completed` after merge. Never use `--worktree current` (shares the coordinator's checkout), `new-child`/`new-top-level` (worker stays open), or one-way `worktree create --agent ... --prompt ...` (no `worker_done`, terminal never released). Workers edit only their assigned worktree.
-- Cleanup: Orca releases a worker terminal ~2 min after `worker_done`. Orca's hourly cleanup removes a worktree and its local branch when its PR is merged, or when it is clean with no new commits for 1 day; it keeps worktrees with uncommitted changes or recent activity. Check with `orca-ide workspace cleanup report --json` (`preview` lists pending removals); never run `workspace cleanup run` without approval. Do not remove merged worktrees by hand. Merge with `gh pr merge --merge` or `--rebase`, not squash.
+- Worker lifecycle, one worktree per worker: `orca-ide orchestration worker-start --worktree new-top-level --repo path:<repo> --name <slug> --base-branch origin/main --spec-file <path> --agent <agent>` (creates a sibling worktree without a separate initial shell, and auto-closes after `worker_done` unless `--keep-open` is passed). Optional board metadata: `orca-ide worktree set --worktree name:<slug> --pr <n>`, then `--workspace-status completed` after merge. Never use `--worktree current` (shares the coordinator's checkout), `new-child`, or one-way `worktree create --agent ... --prompt ...` (no `worker_done`, terminal never released). Workers edit only their assigned worktree.
+- Cleanup: Require workers to close any extra terminal or browser tabs they opened before reporting `worker_done` (or close any leftover tabs in that worktree after `worker_done`). Orca releases a worker terminal ~2 min after `worker_done`. Orca's hourly cleanup removes a worktree and its local branch when its PR is merged, or when it is clean with no new commits for 1 day; it keeps worktrees with uncommitted changes or recent activity. Check with `orca-ide workspace cleanup report --json` (`preview` lists pending removals); never run `workspace cleanup run` without approval. Do not remove merged worktrees by hand. Merge with `gh pr merge --merge` or `--rebase`, not squash.
 - Review worker diffs read-only; request fixes through the worker. If delegation is unsafe, stop and ask.
 - One writer per repo, disjoint scopes, one owner per shared file. Audits are read-only; orchestrator verifies candidates before edits. Missing evidence => "unverified". Orca's hourly cleanup removes merged worktrees without approval; any other pruning or branch deletion needs explicit approval.
 
@@ -34,3 +34,17 @@ Project `.pi/settings.json` owns interactive/memory packages (zentui, rpiv-*, co
 ## Working safely
 
 Read the target repo's `AGENTS.md` and git status (staged, untracked) before editing. Commit only task-owned changes after verification. Push or create remotes only when explicitly requested, except worker PR deliverables (pushed and opened by default unless overridden). Keep secrets and local-only state out of this repo. Prefer `gh-ops` (`assess`, `pr-triage`, `pr-ship`) over chaining multiple `gh` CLI calls for multi-repo CI/PR assessment, PR triage, and merge-gated shipping.
+
+## Agent skills
+
+### Issue tracker
+
+Issues, specs, and plans are tracked git-natively in Seeds (`sd`, `.seeds/`), analyzed and prioritized across dependency graphs with Terrarium (`tr` / `terrarium`), and paired with Mulch (`ml`, `.mulch/`) for structured expertise, decisions, and outcomes. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+Default five-role triage label vocabulary (`needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-human`, `wontfix`) applied via `sd label` and ranked with `tr triage` / `tr priority`. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context layout (`GLOSSARY.md` + `docs/adr/` at the repo root), paired with Mulch (`ml prime` / `ml query` / `ml record`) for structured conventions and decisions. See `docs/agents/domain.md`.
