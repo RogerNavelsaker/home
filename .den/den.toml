@@ -1,3 +1,5 @@
+name = "agent-home"
+
 include = ["/workspace/common/main"]
 
 packages = [
