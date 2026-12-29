@@ -2,6 +2,8 @@
 
 GitHub inventory and visibility checked 2026-11-17. Local checkout paths below are the paths observed in the owner-root scan; this is not a complete worktree registry. Do not move existing checkouts based on this snapshot.
 
+- [common](https://github.com/RogerNavelsaker/common) — public; default branch: `main`.
+  - Checkout: `/workspace/common/main` — canonical shared toolchain (`den`).
 - [nix-config](https://github.com/RogerNavelsaker/nix-config) — public; default branch: `main`.
   - Checkout: `/workspace/RogerNavelsaker/nix-config` — branch `feat/bcachefs-ephemeral-root-qemu-prototype`.
   - Checkout: `/workspace/RogerNavelsaker/nix-config-archive` — branch `feat/miniserver-install-readiness`.
