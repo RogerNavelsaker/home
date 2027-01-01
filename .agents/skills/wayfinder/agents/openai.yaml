@@ -1,0 +1,5 @@
+interface:
+  display_name: "Wayfinder"
+  short_description: "Map an effort or select a workflow"
+policy:
+  allow_implicit_invocation: false
