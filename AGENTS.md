@@ -1,13 +1,13 @@
 # Home Repo Agent Guide
 
-Shared agent starting point at `/workspace/home`: guidance, project-local skills (`.agents/skills/`), and repository-set pointers (`repo-sets/`, pointers only). Supplements `/workspace/AGENTS.md` (layout, branches, worktree rules). Do not add a `CLAUDE.md`.
+Shared agent starting point at `/workspace/home`: guidance, project-local skills (`.agents/skills/`), and repository-set pointers (`repo-sets/`, pointers only). Supplements `/workspace/AGENTS.md` (layout, branches, worktree rules). `AGENTS.md` is the only instruction file: no `CLAUDE.md` or `GEMINI.md`.
 
 ## Autonomy policy (`/workspace/*`)
 
 - You may inspect, create, edit, delete, and run commands anywhere under `/workspace/*` as needed to complete the user's task. Preserve unrelated work and follow the relevant repository and workspace instructions; autonomy does not override branch, worktree, ownership, or safety policies.
 - Do not pause for permission, confirmation, or progress updates for actions permitted by those instructions. Work end-to-end: inspect, implement, run the applicable verification gate, and resolve failures where possible.
 - Stop and ask only when the next necessary action would modify files outside `/workspace/*`, requires external credentials or authorization, conflicts with an explicit approval boundary, or is blocked in a way you cannot resolve. Explain the specific blocker and ask only for what is needed.
-- Orca/worktree rules remain in force. In particular, the Home coordinator is not an implementation checkout: inspect other repos read-only and use the prescribed Orca worker handoff for implementation there. Do not treat general `/workspace/*` autonomy as permission to edit another project's checkout, bypass worker boundaries, prune worktrees, merge, or perform other explicitly gated actions.
+- Orca/worktree rules remain in force. In particular, the Home coordinator is not an implementation checkout: inspect other repos read-only and use the prescribed Orca worker handoff for implementation there. Do not treat general `/workspace/*` autonomy as permission to edit another project's checkout, bypass worker boundaries, prune worktrees, or perform other explicitly gated actions.
 
 ## Router
 
@@ -26,8 +26,8 @@ Read the row that matches the task before acting.
 
 ## Skills
 
-- `.agents/skills/` is the one real project skill folder. `.claude/skills`, `.codex/skills`, and `.gemini/skills` are symlinks to it.
-- A repo with its own `.agents/skills/` gets the same three links. User-level skills live in `~/.agents/skills/`.
+- `.agents/skills/` is the one real project skill folder. `.claude/skills` is the only link to it; other agents read `.agents/skills` directly.
+- Every repo gets the same layout (`link-project-skills --init`) and carries only repo-specific skills. User-invoked and coordinator skills live here; shared and worker skills live in `~/.agents/skills/`.
 - Skills listed in `skills-lock.json` come from `RogerNavelsaker/skills`; change them there.
 
 ## Environment
@@ -45,4 +45,4 @@ The coordinator agent here coordinates; it is not the implementation checkout.
 
 ## Working safely
 
-Read the target repo's `AGENTS.md` and git status (staged, untracked) before editing. Commit only task-owned changes after verification. Push or create remotes only when explicitly requested, except worker PR deliverables (pushed and opened by default unless overridden). Keep secrets and local-only state out of this repo. Prefer `gh-ops` (`assess`, `pr-assess`, `git-audit`, `sync`, `pr-triage`, `pr-ship`), `wt-ops` (`status`, `prune`), and `orca-ops` (`fan-out`, `register`, `cleanup`) over chaining raw `gh`/`git`/`orca-ide` calls. For shell-based file reads and edits without native line-hash tools, prefer `linehash` for hash-verified edits.
+Read the target repo's `AGENTS.md` and git status (staged, untracked) before editing. Commit only task-owned changes after verification. Push task branches by default; create remotes only when explicitly requested. Review and rebase-merge in-scope PRs by default; global rules list when to stop and ask. Keep secrets and local-only state out of this repo. Prefer `gh-ops` (`assess`, `pr-assess`, `git-audit`, `sync`, `pr-triage`, `pr-ship`), `wt-ops` (`status`, `prune`), and `orca-ops` (`fan-out`, `register`, `cleanup`) over chaining raw `gh`/`git`/`orca-ide` calls. For shell-based file reads and edits without native line-hash tools, prefer `linehash` for hash-verified edits.

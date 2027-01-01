@@ -1,23 +1,63 @@
 {
   "skills": {
     "execute-seeds": {
-      "commit": "321a2c332d485f28ab7ff9c5563e73a6590090d1",
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
       "computedHash": "8bca01d8d3f5e847b4f016fd96a29aa200aa44a30a6945d2c4becbd072029848",
       "ref": "main",
       "skillPath": "skills/coordinator/execute-seeds/SKILL.md",
       "source": "RogerNavelsaker/skills",
       "sourceType": "github"
     },
+    "grill-me": {
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "ab1acb9fbd9eaee03da254abb8a8de228d1e7a07475fe959da4a5eefa34ea4b9",
+      "ref": "main",
+      "skillPath": "skills/coordinator/grill-me/SKILL.md",
+      "source": "RogerNavelsaker/skills",
+      "sourceType": "github"
+    },
+    "grill-with-docs": {
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "02e258f41d210f9b2e7cce9faf62b3c59e8fcebe5d2736369c3cd07d471324f8",
+      "ref": "main",
+      "skillPath": "skills/coordinator/grill-with-docs/SKILL.md",
+      "source": "RogerNavelsaker/skills",
+      "sourceType": "github"
+    },
+    "improve-codebase-architecture": {
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "5c5db32ee5e32b43e188c93aab7b454a5dff81ba9f3839e388f5c002318bdb8f",
+      "ref": "main",
+      "skillPath": "skills/coordinator/improve-codebase-architecture/SKILL.md",
+      "source": "RogerNavelsaker/skills",
+      "sourceType": "github"
+    },
+    "init-repo": {
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "1825d38bed082ecf57bdb3ebd74beddd9bd300ee2343810461aed166e9511622",
+      "ref": "main",
+      "skillPath": "skills/coordinator/init-repo/SKILL.md",
+      "source": "RogerNavelsaker/skills",
+      "sourceType": "github"
+    },
     "intermediate-status": {
-      "commit": "68726136fd1e24b6f208d15121ef73d14f46d2f5",
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
       "computedHash": "075d616c6795abf70e712f6f17f7002beb3744e55bfbe350b7f9f9220ce9c2d3",
       "ref": "main",
-      "skillPath": "skills/prompts/intermediate-status/SKILL.md",
+      "skillPath": "skills/coordinator/intermediate-status/SKILL.md",
+      "source": "RogerNavelsaker/skills",
+      "sourceType": "github"
+    },
+    "link-project-skills": {
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "ba2cce149371560ad825a8e92e9c338924618d6a6e8dbe8858dd19443786a422",
+      "ref": "main",
+      "skillPath": "skills/coordinator/link-project-skills/SKILL.md",
       "source": "RogerNavelsaker/skills",
       "sourceType": "github"
     },
     "multi-agent": {
-      "commit": "24f36c6f4dc3556ba3628c18fe28f05cc6403a01",
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
       "computedHash": "7f3289799339c8340911217fdbaa29c6915b2d4021eb6e33ac55184cab93ebdc",
       "ref": "main",
       "skillPath": "skills/coordinator/multi-agent/SKILL.md",
@@ -25,7 +65,7 @@
       "sourceType": "github"
     },
     "multiplexing-tasks": {
-      "commit": "24f36c6f4dc3556ba3628c18fe28f05cc6403a01",
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
       "computedHash": "12b642624a13283a7dcd30d594ea6358efadc094e179c65901982122b598fa76",
       "ref": "main",
       "skillPath": "skills/coordinator/multiplexing-tasks/SKILL.md",
@@ -33,34 +73,66 @@
       "sourceType": "github"
     },
     "project-delivery": {
-      "commit": "321a2c332d485f28ab7ff9c5563e73a6590090d1",
-      "computedHash": "8db89bed33d443cac7851136672e938c1eb8eeabe0d94aef6ff69b14326aff6b",
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "f9196b7a84ba1f648be7e73c4ed23138896409ec978ffe0976c018a68f976387",
       "ref": "main",
       "skillPath": "skills/coordinator/project-delivery/SKILL.md",
       "source": "RogerNavelsaker/skills",
       "sourceType": "github"
     },
     "repo-ops": {
-      "commit": "24f36c6f4dc3556ba3628c18fe28f05cc6403a01",
-      "computedHash": "5ad1b806ea0411c37e2541ef4a0fdea8035d8ddc32ca8860a6891835f58d41e2",
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "870ad37964e61c24e4f8706d5bd5232756b0e36dd3ba6c23571c703e4b4eba13",
       "ref": "main",
       "skillPath": "skills/coordinator/repo-ops/SKILL.md",
       "source": "RogerNavelsaker/skills",
       "sourceType": "github"
     },
+    "retro": {
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "af28880f18e7d7eb58b57446312cf1a8793473c0679830e45faf954526089e95",
+      "ref": "main",
+      "skillPath": "skills/coordinator/retro/SKILL.md",
+      "source": "RogerNavelsaker/skills",
+      "sourceType": "github"
+    },
     "review-and-harden": {
-      "commit": "321a2c332d485f28ab7ff9c5563e73a6590090d1",
-      "computedHash": "c4621b95b1f2861eee744c912359ce21494b552cfd6174c8001e0df520dcd868",
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "6c2929bed6e71bc0b86e153ef642ca36af5750e6ad9deb9afeb164f0d0a7f775",
       "ref": "main",
       "skillPath": "skills/coordinator/review-and-harden/SKILL.md",
       "source": "RogerNavelsaker/skills",
       "sourceType": "github"
     },
     "suggestion": {
-      "commit": "68726136fd1e24b6f208d15121ef73d14f46d2f5",
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
       "computedHash": "aeb132704e677a0035bc3db5817150bf1c784a3f04ae73248bdc173674d55393",
       "ref": "main",
-      "skillPath": "skills/prompts/suggestion/SKILL.md",
+      "skillPath": "skills/coordinator/suggestion/SKILL.md",
+      "source": "RogerNavelsaker/skills",
+      "sourceType": "github"
+    },
+    "triage": {
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "5b2edaa13076da16a6e18263241bfbdf1252f44eadeb413eb38976bdd33fa188",
+      "ref": "main",
+      "skillPath": "skills/coordinator/triage/SKILL.md",
+      "source": "RogerNavelsaker/skills",
+      "sourceType": "github"
+    },
+    "wayfinder": {
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "81bad9c9f41506e3fe91171aec68b8fc4f57a73f20a91529bfe5fc407661b84a",
+      "ref": "main",
+      "skillPath": "skills/coordinator/wayfinder/SKILL.md",
+      "source": "RogerNavelsaker/skills",
+      "sourceType": "github"
+    },
+    "wizard": {
+      "commit": "1bdcc57f53d34ff24a022a25eb6b35e2d162ce5e",
+      "computedHash": "cd2ce7cb4251dcedda671f58543e003103e7eb84155f0d0010eee6ef316c62bf",
+      "ref": "main",
+      "skillPath": "skills/coordinator/wizard/SKILL.md",
       "source": "RogerNavelsaker/skills",
       "sourceType": "github"
     }
